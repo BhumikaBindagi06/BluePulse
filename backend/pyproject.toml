@@ -10,9 +10,13 @@ requires-python = ">=3.11"
 dependencies = [
     "bluepulse_contracts",
     "fastapi>=0.115.0",
+    "geopandas>=1.0.0",
+    "pandas>=3.0.0",
     "psycopg[binary]>=3.1",
     "pydantic>=2.0",
     "pydantic-settings>=2.0",
+    "pyproj>=3.7.0",
+    "shapely>=2.0.0",
     "sqlalchemy>=2.0",
     "uvicorn[standard]>=0.30.0",
 ]
@@ -23,13 +27,20 @@ dev = [
     "pytest>=8.0.0",
     "ruff>=0.6.0",
 ]
+sewer-pipeline = [
+    "matplotlib>=3.10.0",
+    "numpy>=2.0.0",
+    "pyswmm>=2.2.0",
+    "scikit-learn>=1.8.0",
+    "swmm-toolkit>=0.17.0",
+]
 
 [tool.setuptools.packages.find]
 include = ["app*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-pythonpath = ["."]
+pythonpath = [".", ".."]
 
 [tool.ruff]
 line-length = 100

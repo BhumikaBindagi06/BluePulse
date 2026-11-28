@@ -27,12 +27,13 @@ SQLite (`sqlite:///./bluepulse.db`) is used by default. To use PostgreSQL, set `
 
 ### 3. Start the FastAPI server
 
+Run from the repository root (`BluePulse/`) so both `backend/app` and `sewer_module` resolve cleanly:
+
 ```bash
-cd backend
-uvicorn app.main:app --reload
+uvicorn app.main:app --app-dir backend --reload
 ```
 
-Verify the health endpoint at `http://127.0.0.1:8000/api/v1/health`.
+Verify the health endpoints at `http://127.0.0.1:8000/api/v1/health` and `http://127.0.0.1:8000/api/v1/sewer/health`.
 
 ### 4. Run tests and linting
 
