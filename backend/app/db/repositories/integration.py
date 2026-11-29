@@ -298,6 +298,16 @@ def record_diagnosis(
         .where(DiagnosisResultRecord.external_id == result.diagnosis_id)
     )
     if existing is not None:
+        existing_ev_ids = sorted(ev.external_id for ev in existing.evidence_records)
+        if (
+            existing.scenario_id != (scenario.id if scenario else None)
+            or existing.summary != result.summary
+            or existing.confidence != result.confidence
+            or existing_ev_ids != sorted(result.evidence_ids)
+        ):
+            raise IdempotencyConflictError(
+                f"Diagnosis '{result.diagnosis_id}' already exists with different payload."
+            )
         return existing
 
     record = DiagnosisResultRecord(
@@ -335,6 +345,15 @@ def record_impact(
         )
     )
     if existing is not None:
+        if (
+            existing.diagnosis_id != diagnosis.id
+            or existing.severity != assessment.severity
+            or existing.affected_components != list(assessment.affected_components)
+            or existing.summary != assessment.summary
+        ):
+            raise IdempotencyConflictError(
+                f"Impact '{assessment.impact_id}' already exists with different payload."
+            )
         return existing
 
     record = ImpactAssessmentRecord(
