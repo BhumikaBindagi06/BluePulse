@@ -35,9 +35,30 @@ uvicorn app.main:app --app-dir backend --reload
 
 Verify the health endpoints at `http://127.0.0.1:8000/api/v1/health` and `http://127.0.0.1:8000/api/v1/sewer/health`.
 
+Interactive Swagger UI documentation is available at `http://127.0.0.1:8000/docs`.
+
 ### 4. Run tests and linting
 
 ```bash
 ruff check contracts backend
 cd backend && pytest
 ```
+
+## Shared Database & Data Ingestion API
+
+### Database Models (`backend/app/db/models/`)
+
+- `Scenario` (`scenarios`): Simulation or operational scenarios uniquely keyed by `(domain, name)`.
+- `MonitoringReading` (`monitoring_readings`): Multi-domain time-series readings (`sewer`, `water_distribution`, `water_quality`, `integrated`) with UTC timestamps, traceability metadata, and JSON `metrics`.
+- `DetectedEvent` (`detected_events`): Anomalies, fault events, and risk alerts linked to multiple readings (`event_readings`) and evidence records (`event_evidence`).
+- `EvidenceRecord` (`evidence_records`), `DiagnosisResultRecord` (`diagnosis_results`), and `ImpactAssessmentRecord` (`impact_assessments`): Persisted assessment pipeline entities aligned with `bluepulse_contracts`.
+
+### Ingestion Endpoints (`/api/v1/ingestion`)
+
+| Method | Path | Purpose |
+| :--- | :--- | :--- |
+| `POST` | `/api/v1/ingestion/scenarios` | Create or update a scenario keyed by `(domain, name)` |
+| `POST` | `/api/v1/ingestion/readings` | Idempotently ingest a monitoring reading (`409` on conflicting `idempotency_key`) |
+| `POST` | `/api/v1/ingestion/events` | Idempotently ingest a detected event linked to `reading_ids` / `evidence_ids` |
+| `GET` | `/api/v1/ingestion/readings` | Query stored readings with domain, scenario, asset, time-range, and pagination filters |
+| `GET` | `/api/v1/ingestion/events` | Query stored events with domain, scenario, asset, type, severity, status, and pagination filters |
