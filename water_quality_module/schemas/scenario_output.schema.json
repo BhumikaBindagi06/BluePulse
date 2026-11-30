@@ -1,0 +1,587 @@
+{
+  "$defs": {
+    "AlertRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "alert_id": {
+          "title": "Alert Id",
+          "type": "string"
+        },
+        "scenario_id": {
+          "title": "Scenario Id",
+          "type": "string"
+        },
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "network_type": {
+          "const": "quality",
+          "default": "quality",
+          "title": "Network Type",
+          "type": "string"
+        },
+        "measurement_type": {
+          "enum": [
+            "chlorine_residual",
+            "simulated_contaminant_tracer"
+          ],
+          "title": "Measurement Type",
+          "type": "string"
+        },
+        "observed_value": {
+          "title": "Observed Value",
+          "type": "number"
+        },
+        "unit": {
+          "const": "mg/L",
+          "title": "Unit",
+          "type": "string"
+        },
+        "baseline_value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Baseline Value"
+        },
+        "threshold": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Threshold"
+        },
+        "severity": {
+          "enum": [
+            "info",
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "title": "Severity",
+          "type": "string"
+        },
+        "detection_method": {
+          "enum": [
+            "threshold",
+            "rolling_zscore"
+          ],
+          "title": "Detection Method",
+          "type": "string"
+        },
+        "summary": {
+          "title": "Summary",
+          "type": "string"
+        },
+        "evidence": {
+          "additionalProperties": true,
+          "title": "Evidence",
+          "type": "object"
+        },
+        "sensor_provenance": {
+          "$ref": "#/$defs/SensorProvenance"
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Uncertainty"
+        },
+        "status": {
+          "enum": [
+            "generated",
+            "detected",
+            "assessed",
+            "reviewed",
+            "resolved",
+            "closed"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "model_version": {
+          "title": "Model Version",
+          "type": "string"
+        },
+        "synthetic": {
+          "title": "Synthetic",
+          "type": "boolean"
+        },
+        "disclaimer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Disclaimer"
+        }
+      },
+      "required": [
+        "alert_id",
+        "scenario_id",
+        "timestamp",
+        "location_id",
+        "measurement_type",
+        "observed_value",
+        "unit",
+        "severity",
+        "detection_method",
+        "summary",
+        "evidence",
+        "sensor_provenance",
+        "status",
+        "model_version",
+        "synthetic"
+      ],
+      "title": "AlertRecord",
+      "type": "object"
+    },
+    "MeasurementRecord": {
+      "additionalProperties": false,
+      "properties": {
+        "timestamp": {
+          "format": "date-time",
+          "title": "Timestamp",
+          "type": "string"
+        },
+        "scenario_id": {
+          "title": "Scenario Id",
+          "type": "string"
+        },
+        "network_type": {
+          "const": "quality",
+          "default": "quality",
+          "title": "Network Type",
+          "type": "string"
+        },
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "measurement_type": {
+          "enum": [
+            "chlorine_residual",
+            "water_age",
+            "simulated_contaminant_tracer"
+          ],
+          "title": "Measurement Type",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "number"
+        },
+        "unit": {
+          "enum": [
+            "mg/L",
+            "hours"
+          ],
+          "title": "Unit",
+          "type": "string"
+        },
+        "source_type": {
+          "enum": [
+            "simulation",
+            "virtual"
+          ],
+          "title": "Source Type",
+          "type": "string"
+        },
+        "quality_status": {
+          "enum": [
+            "valid",
+            "estimated",
+            "missing",
+            "suspect"
+          ],
+          "title": "Quality Status",
+          "type": "string"
+        },
+        "uncertainty": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Uncertainty"
+        },
+        "uncertainty_note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Uncertainty Note"
+        },
+        "model_version": {
+          "title": "Model Version",
+          "type": "string"
+        },
+        "sensor_provenance": {
+          "$ref": "#/$defs/SensorProvenance"
+        },
+        "synthetic": {
+          "title": "Synthetic",
+          "type": "boolean"
+        },
+        "disclaimer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Disclaimer"
+        }
+      },
+      "required": [
+        "timestamp",
+        "scenario_id",
+        "location_id",
+        "measurement_type",
+        "value",
+        "unit",
+        "source_type",
+        "quality_status",
+        "model_version",
+        "sensor_provenance",
+        "synthetic"
+      ],
+      "title": "MeasurementRecord",
+      "type": "object"
+    },
+    "ScenarioManifest": {
+      "additionalProperties": false,
+      "properties": {
+        "scenario_id": {
+          "title": "Scenario Id",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "parameters": {
+          "additionalProperties": true,
+          "title": "Parameters",
+          "type": "object"
+        },
+        "seed": {
+          "title": "Seed",
+          "type": "integer"
+        },
+        "model_version": {
+          "title": "Model Version",
+          "type": "string"
+        },
+        "network_id": {
+          "title": "Network Id",
+          "type": "string"
+        },
+        "source_type": {
+          "const": "simulation",
+          "title": "Source Type",
+          "type": "string"
+        },
+        "synthetic": {
+          "title": "Synthetic",
+          "type": "boolean"
+        },
+        "start_time": {
+          "format": "date-time",
+          "title": "Start Time",
+          "type": "string"
+        },
+        "end_time": {
+          "format": "date-time",
+          "title": "End Time",
+          "type": "string"
+        },
+        "disclaimer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Disclaimer"
+        }
+      },
+      "required": [
+        "scenario_id",
+        "description",
+        "parameters",
+        "seed",
+        "model_version",
+        "network_id",
+        "source_type",
+        "synthetic",
+        "start_time",
+        "end_time"
+      ],
+      "title": "ScenarioManifest",
+      "type": "object"
+    },
+    "SensorProvenance": {
+      "additionalProperties": false,
+      "properties": {
+        "sensor_id": {
+          "title": "Sensor Id",
+          "type": "string"
+        },
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "method": {
+          "enum": [
+            "direct_epanet_result",
+            "inverse_pipe_path_distance"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "model_version": {
+          "title": "Model Version",
+          "type": "string"
+        },
+        "scenario_id": {
+          "title": "Scenario Id",
+          "type": "string"
+        },
+        "network_id": {
+          "title": "Network Id",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Config Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sensor_id",
+        "location_id",
+        "method",
+        "model_version",
+        "scenario_id",
+        "network_id",
+        "config_sha256"
+      ],
+      "title": "SensorProvenance",
+      "type": "object"
+    },
+    "VirtualSensorValidation": {
+      "additionalProperties": false,
+      "properties": {
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "phase": {
+          "enum": [
+            "warmup",
+            "post_warmup"
+          ],
+          "title": "Phase",
+          "type": "string"
+        },
+        "method": {
+          "const": "leave_one_sensor_out_inverse_pipe_path_distance",
+          "title": "Method",
+          "type": "string"
+        },
+        "sample_count": {
+          "minimum": 1,
+          "title": "Sample Count",
+          "type": "integer"
+        },
+        "mae_mg_l": {
+          "minimum": 0,
+          "title": "Mae Mg L",
+          "type": "number"
+        },
+        "rmse_mg_l": {
+          "minimum": 0,
+          "title": "Rmse Mg L",
+          "type": "number"
+        }
+      },
+      "required": [
+        "location_id",
+        "phase",
+        "method",
+        "sample_count",
+        "mae_mg_l",
+        "rmse_mg_l"
+      ],
+      "title": "VirtualSensorValidation",
+      "type": "object"
+    },
+    "WaterAgeSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "mean_age_hours": {
+          "minimum": 0,
+          "title": "Mean Age Hours",
+          "type": "number"
+        },
+        "maximum_age_hours": {
+          "minimum": 0,
+          "title": "Maximum Age Hours",
+          "type": "number"
+        },
+        "threshold_hours": {
+          "exclusiveMinimum": 0,
+          "title": "Threshold Hours",
+          "type": "number"
+        },
+        "exceeds_threshold": {
+          "title": "Exceeds Threshold",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "location_id",
+        "mean_age_hours",
+        "maximum_age_hours",
+        "threshold_hours",
+        "exceeds_threshold"
+      ],
+      "title": "WaterAgeSummary",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "manifest": {
+      "$ref": "#/$defs/ScenarioManifest"
+    },
+    "measurements": {
+      "items": {
+        "$ref": "#/$defs/MeasurementRecord"
+      },
+      "title": "Measurements",
+      "type": "array"
+    },
+    "alerts": {
+      "items": {
+        "$ref": "#/$defs/AlertRecord"
+      },
+      "title": "Alerts",
+      "type": "array"
+    },
+    "water_age_summary": {
+      "items": {
+        "$ref": "#/$defs/WaterAgeSummary"
+      },
+      "title": "Water Age Summary",
+      "type": "array"
+    },
+    "chlorine_age_association": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "integer"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "title": "Chlorine Age Association",
+      "type": "object"
+    },
+    "virtual_sensor_validation": {
+      "items": {
+        "$ref": "#/$defs/VirtualSensorValidation"
+      },
+      "title": "Virtual Sensor Validation",
+      "type": "array"
+    },
+    "detector_evaluation": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "number"
+          },
+          {
+            "type": "integer"
+          },
+          {
+            "type": "boolean"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "title": "Detector Evaluation",
+      "type": "object"
+    },
+    "evaluation_note": {
+      "title": "Evaluation Note",
+      "type": "string"
+    }
+  },
+  "required": [
+    "manifest",
+    "measurements",
+    "alerts",
+    "water_age_summary",
+    "chlorine_age_association",
+    "virtual_sensor_validation",
+    "detector_evaluation",
+    "evaluation_note"
+  ],
+  "title": "ScenarioOutput",
+  "type": "object"
+}

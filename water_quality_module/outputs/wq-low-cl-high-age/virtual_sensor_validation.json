@@ -1,0 +1,34 @@
+[
+  {
+    "location_id": "10",
+    "phase": "post_warmup",
+    "method": "leave_one_sensor_out_inverse_pipe_path_distance",
+    "sample_count": 3,
+    "mae_mg_l": 0.9904515544573466,
+    "rmse_mg_l": 0.9904972877382656
+  },
+  {
+    "location_id": "10",
+    "phase": "warmup",
+    "method": "leave_one_sensor_out_inverse_pipe_path_distance",
+    "sample_count": 1,
+    "mae_mg_l": 0.0,
+    "rmse_mg_l": 0.0
+  },
+  {
+    "location_id": "31",
+    "phase": "post_warmup",
+    "method": "leave_one_sensor_out_inverse_pipe_path_distance",
+    "sample_count": 3,
+    "mae_mg_l": 0.9904515544573466,
+    "rmse_mg_l": 0.9904972877382656
+  },
+  {
+    "location_id": "31",
+    "phase": "warmup",
+    "method": "leave_one_sensor_out_inverse_pipe_path_distance",
+    "sample_count": 1,
+    "mae_mg_l": 0.0,
+    "rmse_mg_l": 0.0
+  }
+]

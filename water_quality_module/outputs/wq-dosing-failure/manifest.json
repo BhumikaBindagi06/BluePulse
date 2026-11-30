@@ -1,0 +1,29 @@
+{
+  "scenario_id": "wq-dosing-failure",
+  "description": "Chlorine SETPOINT dose is reduced to zero during the compact sample window.",
+  "parameters": {
+    "chlorine_source_node": "10",
+    "chlorine_source_type": "SETPOINT",
+    "chlorine_dose_mg_l": 1.0,
+    "bulk_decay_per_day": 0.2,
+    "wall_decay_per_day": 0.0,
+    "demand_multiplier": 1.0,
+    "dose_failure_window_hours": [
+      2,
+      4
+    ],
+    "contaminant_node": null,
+    "contaminant_event_hours": null,
+    "contaminant_concentration_mg_l": null,
+    "duration_hours": 6,
+    "warmup_hours": 1
+  },
+  "seed": 202602,
+  "model_version": "0.1.0",
+  "network_id": "wntr-net1",
+  "source_type": "simulation",
+  "synthetic": true,
+  "start_time": "2026-01-01T00:00:00Z",
+  "end_time": "2026-01-01T06:00:00Z",
+  "disclaimer": "Synthetic WNTR/EPANET simulation; not a physical sensor observation."
+}

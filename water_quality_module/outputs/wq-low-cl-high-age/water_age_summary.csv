@@ -1,0 +1,6 @@
+location_id,mean_age_hours,maximum_age_hours,threshold_hours,exceeds_threshold
+10,0.867361111111111,2.734722222222222,24.0,False
+31,3.0,6.0,24.0,False
+11,1.8908698187934028,4.2227783203125,24.0,False
+9,0.0,0.0,24.0,False
+2,2.9804259236653645,5.961373697916667,24.0,False
