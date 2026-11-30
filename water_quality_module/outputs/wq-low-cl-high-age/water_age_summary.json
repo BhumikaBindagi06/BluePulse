@@ -1,0 +1,37 @@
+[
+  {
+    "location_id": "10",
+    "mean_age_hours": 0.867361111111111,
+    "maximum_age_hours": 2.734722222222222,
+    "threshold_hours": 24.0,
+    "exceeds_threshold": false
+  },
+  {
+    "location_id": "31",
+    "mean_age_hours": 3.0,
+    "maximum_age_hours": 6.0,
+    "threshold_hours": 24.0,
+    "exceeds_threshold": false
+  },
+  {
+    "location_id": "11",
+    "mean_age_hours": 1.8908698187934028,
+    "maximum_age_hours": 4.2227783203125,
+    "threshold_hours": 24.0,
+    "exceeds_threshold": false
+  },
+  {
+    "location_id": "9",
+    "mean_age_hours": 0.0,
+    "maximum_age_hours": 0.0,
+    "threshold_hours": 24.0,
+    "exceeds_threshold": false
+  },
+  {
+    "location_id": "2",
+    "mean_age_hours": 2.9804259236653645,
+    "maximum_age_hours": 5.961373697916667,
+    "threshold_hours": 24.0,
+    "exceeds_threshold": false
+  }
+]
