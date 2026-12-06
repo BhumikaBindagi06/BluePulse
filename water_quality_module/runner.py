@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import math
 from datetime import UTC, datetime, timedelta
-from typing import Any
+from typing import Any, Literal
 
 from water_quality_module.config import (
     ModuleConfig,
@@ -46,7 +46,7 @@ def _provenance(
     config: ModuleConfig,
     scenario: ScenarioConfig,
     location_id: str,
-    method: str,
+    method: Literal["direct_epanet_result", "inverse_pipe_path_distance"],
     config_digest: str,
 ) -> SensorProvenance:
     prefix = "virtual" if method == "inverse_pipe_path_distance" else "simulation"

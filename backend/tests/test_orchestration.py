@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections.abc import Generator
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -23,7 +24,7 @@ from app.orchestration import (
 
 
 @pytest.fixture()
-def orch_env(tmp_path: Path) -> tuple[str, sessionmaker[Session]]:
+def orch_env(tmp_path: Path) -> Generator[tuple[str, sessionmaker[Session]], None, None]:
     """Create isolated app and checkpoint SQLite databases."""
     app_db = tmp_path / "app_orch.db"
     ckpt_db = tmp_path / "checkpoints_orch.db"

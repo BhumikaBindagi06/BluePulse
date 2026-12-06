@@ -23,6 +23,7 @@ from contextlib import contextmanager
 from typing import Any, Literal
 from uuid import uuid4
 
+from langchain_core.runnables import RunnableConfig
 from langgraph.checkpoint.base import BaseCheckpointSaver
 from langgraph.checkpoint.postgres import PostgresSaver
 from langgraph.checkpoint.sqlite import SqliteSaver
@@ -130,14 +131,15 @@ def run_assessment_workflow(
     configurable: dict[str, Any] = {"thread_id": workflow_id}
     if session_factory is not None:
         configurable["session_factory"] = session_factory
+    run_config: RunnableConfig = {"configurable": configurable}
 
     if checkpointer is not None:
         graph = build_workflow_graph(checkpointer=checkpointer)
-        return graph.invoke(state_to_run, config={"configurable": configurable})
+        return graph.invoke(state_to_run, config=run_config)
 
     with open_checkpointer(database_url=database_url) as managed_checkpointer:
         graph = build_workflow_graph(checkpointer=managed_checkpointer)
-        return graph.invoke(state_to_run, config={"configurable": configurable})
+        return graph.invoke(state_to_run, config=run_config)
 
 
 def submit_human_review(
@@ -161,7 +163,7 @@ def submit_human_review(
     if not reviewed_by.strip():
         raise WorkflowReviewError("reviewed_by must be a non-empty operator identifier.")
 
-    config: dict[str, Any] = {"configurable": {"thread_id": workflow_id}}
+    config: RunnableConfig = {"configurable": {"thread_id": workflow_id}}
 
     def _apply_and_resume(active_cp: BaseCheckpointSaver[Any]) -> AgentWorkflowState:
         with _get_review_lock(workflow_id):

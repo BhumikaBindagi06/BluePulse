@@ -6,13 +6,16 @@ import math
 import statistics
 from collections import defaultdict
 from datetime import datetime, timedelta
+from typing import Literal
 from uuid import NAMESPACE_URL, uuid5
 
 from water_quality_module.config import ModuleConfig, ScenarioConfig
 from water_quality_module.schemas import AlertRecord, MeasurementRecord
 
 
-def _severity(value: float, lower: float, upper: float) -> str:
+def _severity(
+    value: float, lower: float, upper: float
+) -> Literal["info", "low", "medium", "high", "critical"]:
     if value > upper:
         return "critical"
     if value < 0.05:

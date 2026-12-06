@@ -8,6 +8,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 import pytest
+from fastapi import FastAPI
 from fastapi.testclient import TestClient
 from sqlalchemy.orm import Session, sessionmaker
 
@@ -47,7 +48,7 @@ def orch_api_env(
 
     test_app.dependency_overrides[get_db] = _override_get_db
 
-    with test_app.dependency_overrides and TestClient(test_app) as client:
+    with TestClient(test_app) as client:
         yield client, session_factory, ckpt_url
 
     test_app.dependency_overrides.clear()
@@ -129,6 +130,7 @@ def test_get_workflow_approve_and_prevent_duplicate_review(
     )
 
     # Checkpointer instance is reused across requests
+    assert isinstance(client.app, FastAPI)
     cp_before = client.app.state.checkpointer
     started = client.post("/api/v1/orchestration/workflows/run", json={"domain": "sewer"})
     assert started.status_code == 200

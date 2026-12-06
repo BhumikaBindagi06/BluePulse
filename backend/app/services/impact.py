@@ -24,6 +24,7 @@ SEVERITY_SCORE_WEIGHTS: dict[str, float] = {
     "MODERATE": 24.0,
     "MEDIUM": 24.0,
     "LOW": 10.0,
+    "INFO": 5.0,
 }
 
 

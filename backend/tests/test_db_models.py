@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections.abc import Generator
 from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -34,7 +35,7 @@ from app.db.session import _build_engine, get_db, init_db
 
 
 @pytest.fixture()
-def db_session(tmp_path: Path) -> Session:
+def db_session(tmp_path: Path) -> Generator[Session, None, None]:
     """Create an isolated temporary SQLite database and yield a session."""
     db_path = tmp_path / "test_bluepulse.db"
     test_engine = _build_engine(f"sqlite:///{db_path}")

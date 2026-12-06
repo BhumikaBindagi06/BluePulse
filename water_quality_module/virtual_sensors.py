@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections import defaultdict
-from typing import Any
+from typing import Any, Literal
 
 import networkx as nx
 
@@ -78,11 +78,13 @@ def validate_virtual_trace(
 ) -> list[VirtualSensorValidation]:
     """Leave one configured simulated sensor out and compare estimates to EPANET truth."""
     graph = build_pipe_graph(network)
-    errors: dict[tuple[str, str], list[float]] = defaultdict(list)
+    errors: dict[tuple[str, Literal["warmup", "post_warmup"]], list[float]] = defaultdict(list)
     warmup_seconds = config.time.warmup_hours * 3_600
 
     for time_seconds in quality_frame.index:
-        phase = "warmup" if time_seconds < warmup_seconds else "post_warmup"
+        phase: Literal["warmup", "post_warmup"] = (
+            "warmup" if time_seconds < warmup_seconds else "post_warmup"
+        )
         all_values = {
             node: mg_l_to_kg_m3(float(quality_frame.loc[time_seconds, node]))
             for node in config.network.sensor_nodes
