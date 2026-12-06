@@ -1,0 +1,75 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "scenario_id": {
+      "title": "Scenario Id",
+      "type": "string"
+    },
+    "description": {
+      "title": "Description",
+      "type": "string"
+    },
+    "parameters": {
+      "additionalProperties": true,
+      "title": "Parameters",
+      "type": "object"
+    },
+    "seed": {
+      "title": "Seed",
+      "type": "integer"
+    },
+    "model_version": {
+      "title": "Model Version",
+      "type": "string"
+    },
+    "network_id": {
+      "title": "Network Id",
+      "type": "string"
+    },
+    "source_type": {
+      "const": "simulation",
+      "title": "Source Type",
+      "type": "string"
+    },
+    "synthetic": {
+      "title": "Synthetic",
+      "type": "boolean"
+    },
+    "start_time": {
+      "format": "date-time",
+      "title": "Start Time",
+      "type": "string"
+    },
+    "end_time": {
+      "format": "date-time",
+      "title": "End Time",
+      "type": "string"
+    },
+    "disclaimer": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Disclaimer"
+    }
+  },
+  "required": [
+    "scenario_id",
+    "description",
+    "parameters",
+    "seed",
+    "model_version",
+    "network_id",
+    "source_type",
+    "synthetic",
+    "start_time",
+    "end_time"
+  ],
+  "title": "ScenarioManifest",
+  "type": "object"
+}

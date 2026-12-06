@@ -1,0 +1,176 @@
+{
+  "$defs": {
+    "SensorProvenance": {
+      "additionalProperties": false,
+      "properties": {
+        "sensor_id": {
+          "title": "Sensor Id",
+          "type": "string"
+        },
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "method": {
+          "enum": [
+            "direct_epanet_result",
+            "inverse_pipe_path_distance"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "model_version": {
+          "title": "Model Version",
+          "type": "string"
+        },
+        "scenario_id": {
+          "title": "Scenario Id",
+          "type": "string"
+        },
+        "network_id": {
+          "title": "Network Id",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Config Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sensor_id",
+        "location_id",
+        "method",
+        "model_version",
+        "scenario_id",
+        "network_id",
+        "config_sha256"
+      ],
+      "title": "SensorProvenance",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "timestamp": {
+      "format": "date-time",
+      "title": "Timestamp",
+      "type": "string"
+    },
+    "scenario_id": {
+      "title": "Scenario Id",
+      "type": "string"
+    },
+    "network_type": {
+      "const": "quality",
+      "default": "quality",
+      "title": "Network Type",
+      "type": "string"
+    },
+    "location_id": {
+      "title": "Location Id",
+      "type": "string"
+    },
+    "measurement_type": {
+      "enum": [
+        "chlorine_residual",
+        "water_age",
+        "simulated_contaminant_tracer"
+      ],
+      "title": "Measurement Type",
+      "type": "string"
+    },
+    "value": {
+      "title": "Value",
+      "type": "number"
+    },
+    "unit": {
+      "enum": [
+        "mg/L",
+        "hours"
+      ],
+      "title": "Unit",
+      "type": "string"
+    },
+    "source_type": {
+      "enum": [
+        "simulation",
+        "virtual"
+      ],
+      "title": "Source Type",
+      "type": "string"
+    },
+    "quality_status": {
+      "enum": [
+        "valid",
+        "estimated",
+        "missing",
+        "suspect"
+      ],
+      "title": "Quality Status",
+      "type": "string"
+    },
+    "uncertainty": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Uncertainty"
+    },
+    "uncertainty_note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Uncertainty Note"
+    },
+    "model_version": {
+      "title": "Model Version",
+      "type": "string"
+    },
+    "sensor_provenance": {
+      "$ref": "#/$defs/SensorProvenance"
+    },
+    "synthetic": {
+      "title": "Synthetic",
+      "type": "boolean"
+    },
+    "disclaimer": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Disclaimer"
+    }
+  },
+  "required": [
+    "timestamp",
+    "scenario_id",
+    "location_id",
+    "measurement_type",
+    "value",
+    "unit",
+    "source_type",
+    "quality_status",
+    "model_version",
+    "sensor_provenance",
+    "synthetic"
+  ],
+  "title": "MeasurementRecord",
+  "type": "object"
+}

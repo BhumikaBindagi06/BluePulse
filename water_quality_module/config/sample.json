@@ -1,0 +1,118 @@
+{
+  "model_version": "0.1.0",
+  "network": {
+    "network_id": "wntr-net1",
+    "example_model": "Net1",
+    "inp_path": null,
+    "source_type": "simulation",
+    "sensor_nodes": ["10", "31"],
+    "virtual_nodes": ["11"],
+    "age_only_nodes": ["9", "2"],
+    "location_roles": {
+      "junction": ["10", "11", "31"],
+      "reservoir": ["9"],
+      "tank": ["2"],
+      "dma_inlet_placeholder": ["10"],
+      "dma_outlet_placeholder": ["31"]
+    },
+    "dma_note": "Net1 has no defined DMAs. Nodes 10 and 31 are explicitly documented placeholders, not actual DMA boundaries."
+  },
+  "time": {
+    "duration_hours": 6,
+    "warmup_hours": 1,
+    "quality_timestep_seconds": 300,
+    "hydraulic_timestep_seconds": 3600,
+    "report_timestep_seconds": 7200,
+    "pattern_timestep_seconds": 3600,
+    "start_datetime": "2026-01-01T00:00:00+00:00"
+  },
+  "chlorine": {
+    "source_node": "10",
+    "source_type": "SETPOINT",
+    "dose_mg_l": 1.0,
+    "bulk_order": 1,
+    "bulk_decay": {
+      "value": 0.2,
+      "unit": "1/day",
+      "source": "ASSUMED, uncalibrated screening value within the order-of-magnitude range specified for initial development; verify against the adopted network and chlorine data.",
+      "limitations": "Temperature-independent global first-order decay; no Member 1 network or field calibration is available."
+    },
+    "wall_order": 1,
+    "wall_decay": {
+      "value": 0.0,
+      "unit": "1/day",
+      "source": "ASSUMED zero default because pipe material and calibration data are unavailable.",
+      "limitations": "Wall reaction is configurable but disabled by default; a single global coefficient cannot represent material/diameter differences."
+    },
+    "roughness_correlation": null,
+    "pipe_overrides": {},
+    "tank_bulk_decay_overrides": {},
+    "tank_mixing_note": "Use each input INP model's tank mixing definition; the Net1 example model is not calibrated for BluePulse."
+  },
+  "limits": {
+    "chlorine_min_mg_l": 0.2,
+    "chlorine_min_source": "BIS IS 10500:2012, free residual chlorine minimum at consumer end after the prescribed contact period; operational screening threshold only.",
+    "chlorine_max_mg_l": 5.0,
+    "chlorine_max_source": "WHO Guidelines for Drinking-water Quality, chemical fact sheet: guideline value for free chlorine (2022).",
+    "jurisdiction": "India screening context; WHO value is an international guideline, not an operating permit."
+  },
+  "water_age": {
+    "threshold_hours": 24.0,
+    "threshold_source": "ASSUMED screening threshold; not a regulatory limit and not calibrated to a service area."
+  },
+  "detector": {
+    "rolling_window_samples": 12,
+    "zscore_threshold": 3.0,
+    "near_zero_variance_epsilon": 1e-12
+  },
+  "scenarios": [
+    {
+      "scenario_id": "wq-normal",
+      "description": "Compact 6-hour Net1 baseline chlorine and water-age sample run.",
+      "seed": 202601,
+      "is_baseline": true,
+      "synthetic": true,
+      "demand_multiplier": 1.0,
+      "dose_failure_window_hours": null,
+      "contaminant_node": null,
+      "contaminant_event_hours": null,
+      "contaminant_concentration_mg_l": null
+    },
+    {
+      "scenario_id": "wq-dosing-failure",
+      "description": "Chlorine SETPOINT dose is reduced to zero during the compact sample window.",
+      "seed": 202602,
+      "is_baseline": false,
+      "synthetic": true,
+      "demand_multiplier": 1.0,
+      "dose_failure_window_hours": [2, 4],
+      "contaminant_node": null,
+      "contaminant_event_hours": null,
+      "contaminant_concentration_mg_l": null
+    },
+    {
+      "scenario_id": "wq-low-cl-high-age",
+      "description": "Reduced demand multiplier is used as a reproducible low-flow/high-water-age stress case.",
+      "seed": 202603,
+      "is_baseline": false,
+      "synthetic": true,
+      "demand_multiplier": 0.2,
+      "dose_failure_window_hours": null,
+      "contaminant_node": null,
+      "contaminant_event_hours": null,
+      "contaminant_concentration_mg_l": null
+    },
+    {
+      "scenario_id": "wq-simulated-contamination",
+      "description": "Separate synthetic tracer SETPOINT injection; this is not evidence of real contamination.",
+      "seed": 202604,
+      "is_baseline": false,
+      "synthetic": true,
+      "demand_multiplier": 1.0,
+      "dose_failure_window_hours": null,
+      "contaminant_node": "22",
+      "contaminant_event_hours": [2, 4],
+      "contaminant_concentration_mg_l": 1.0
+    }
+  ]
+}

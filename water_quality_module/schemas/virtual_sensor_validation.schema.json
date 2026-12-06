@@ -1,0 +1,55 @@
+{
+  "$defs": {
+    "VirtualSensorValidation": {
+      "additionalProperties": false,
+      "properties": {
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "phase": {
+          "enum": [
+            "warmup",
+            "post_warmup"
+          ],
+          "title": "Phase",
+          "type": "string"
+        },
+        "method": {
+          "const": "leave_one_sensor_out_inverse_pipe_path_distance",
+          "title": "Method",
+          "type": "string"
+        },
+        "sample_count": {
+          "minimum": 1,
+          "title": "Sample Count",
+          "type": "integer"
+        },
+        "mae_mg_l": {
+          "minimum": 0,
+          "title": "Mae Mg L",
+          "type": "number"
+        },
+        "rmse_mg_l": {
+          "minimum": 0,
+          "title": "Rmse Mg L",
+          "type": "number"
+        }
+      },
+      "required": [
+        "location_id",
+        "phase",
+        "method",
+        "sample_count",
+        "mae_mg_l",
+        "rmse_mg_l"
+      ],
+      "title": "VirtualSensorValidation",
+      "type": "object"
+    }
+  },
+  "items": {
+    "$ref": "#/$defs/VirtualSensorValidation"
+  },
+  "type": "array"
+}
