@@ -81,11 +81,13 @@ export default function App() {
         />
 
         <main className="workspace">
-          <SectionContent
-            activeSection={activeSection}
-            health={health}
-            onSelectSection={setActiveSection}
-          />
+          <div key={activeSection} className="section-animate">
+            <SectionContent
+              activeSection={activeSection}
+              health={health}
+              onSelectSection={setActiveSection}
+            />
+          </div>
         </main>
       </div>
     </div>

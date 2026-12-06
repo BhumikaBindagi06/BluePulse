@@ -1,6 +1,6 @@
-import { API_BASE_URL } from "../services/api";
+import { Menu, RefreshCw } from "lucide-react";
+
 import type { BackendHealthStatus, NavigationItem } from "../types/api";
-import { MenuIcon, RefreshIcon } from "./Icons";
 
 interface HeaderProps {
   currentSection: NavigationItem;
@@ -8,36 +8,34 @@ interface HeaderProps {
   onOpenMobileMenu: () => void;
 }
 
-function getStatusBadgeMeta(health: BackendHealthStatus) {
+function getStatusMeta(health: BackendHealthStatus) {
   switch (health.state) {
     case "connected":
       return {
-        label: "Backend Connected",
-        className: "health-badge--connected",
-        detail: health.data
-          ? `${health.data.environment} · DB ${health.data.database}`
-          : "OK",
+        title: "Live mode",
+        sub: health.data
+          ? `API connected · ${health.data.database}`
+          : "API connected",
+        className: "mode-pill--live",
       };
     case "degraded":
       return {
-        label: "Backend Degraded",
-        className: "health-badge--degraded",
-        detail: health.data
-          ? `${health.data.environment} · DB ${health.data.database}`
-          : "Degraded",
-      };
-    case "offline":
-      return {
-        label: "Backend Offline",
-        className: "health-badge--offline",
-        detail: health.error ?? "Connection failed",
+        title: "Degraded mode",
+        sub: "API degraded",
+        className: "mode-pill--demo",
       };
     case "checking":
+      return {
+        title: "Connecting",
+        sub: "Checking API…",
+        className: "mode-pill--checking",
+      };
+    case "offline":
     default:
       return {
-        label: "Checking Backend…",
-        className: "health-badge--checking",
-        detail: "Polling /api/v1/health",
+        title: "Backend Offline",
+        sub: "API unreachable",
+        className: "mode-pill--demo",
       };
   }
 }
@@ -47,7 +45,7 @@ export function Header({
   health,
   onOpenMobileMenu,
 }: HeaderProps) {
-  const badge = getStatusBadgeMeta(health);
+  const status = getStatusMeta(health);
 
   return (
     <header className="topbar">
@@ -58,43 +56,40 @@ export function Header({
           onClick={onOpenMobileMenu}
           aria-label="Open navigation menu"
         >
-          <MenuIcon className="icon-sm" />
+          <Menu className="icon-sm" />
         </button>
-        <div>
-          <div className="topbar__title-row">
-            <h1 className="topbar__title">{currentSection.label}</h1>
-            <span className="stage-chip">{currentSection.stageLabel}</span>
-          </div>
-          <p className="topbar__subtitle">{currentSection.subtitle}</p>
+
+        <div className="topbar__breadcrumb">
+          <span>CONSOLE</span>
+          <span>/</span>
+          <span className="topbar__breadcrumb-current">
+            {currentSection.label.toUpperCase()}
+          </span>
         </div>
       </div>
 
       <div className="topbar__right">
-        <div className="api-target" title="Configured via VITE_API_BASE_URL">
-          <span className="api-target__label">API</span>
-          <code className="api-target__url">{API_BASE_URL}</code>
+        <div className={`mode-pill ${status.className}`} role="status" aria-live="polite">
+          <span className="mode-pill__dot" />
+          <div className="mode-pill__text">
+            <span className="mode-pill__title">{status.title}</span>
+            <span className="mode-pill__sub">{status.sub}</span>
+          </div>
         </div>
 
-        <div className={`health-badge ${badge.className}`} role="status" aria-live="polite">
-          <span className="health-badge__dot" />
-          <div className="health-badge__text">
-            <span className="health-badge__label">{badge.label}</span>
-            <span className="health-badge__detail">{badge.detail}</span>
-          </div>
-          <button
-            type="button"
-            className="health-badge__refresh"
-            onClick={health.refresh}
-            title={
-              health.lastCheckedAt
-                ? `Last checked at ${health.lastCheckedAt}. Click to re-check.`
-                : "Re-check backend health"
-            }
-            aria-label="Refresh backend connection status"
-          >
-            <RefreshIcon className="icon-xs" />
-          </button>
-        </div>
+        <button
+          type="button"
+          className="topbar__refresh-btn"
+          onClick={health.refresh}
+          title={
+            health.lastCheckedAt
+              ? `Last checked at ${health.lastCheckedAt}. Click to refresh.`
+              : "Refresh backend connection status"
+          }
+          aria-label="Refresh backend connection status"
+        >
+          <RefreshCw className="icon-xs" />
+        </button>
       </div>
     </header>
   );

@@ -69,6 +69,26 @@ export function HumanReviewSection() {
 
   return (
     <div className="section-stack">
+      <header className="hero-header">
+        <div>
+          <div className="hero-eyebrow">HUMAN-IN-THE-LOOP</div>
+          <h1 className="hero-title">
+            Workflow review &amp;
+            <br />
+            operator sign-off.
+          </h1>
+          <p className="hero-subtitle">
+            Start LangGraph assessment workflows, inspect paused checkpoints,
+            and record operator approval or rejection without executing physical
+            network controls.
+          </p>
+        </div>
+
+        <div className="endpoint-badge">
+          POST /api/v1/orchestration/workflows/run
+        </div>
+      </header>
+
       <div className="notice-banner" role="note">
         <strong>Backend API Scope &amp; Limitations:</strong> Workflows are started
         via <code>POST /api/v1/orchestration/workflows/run</code>, retrieved by exact{" "}

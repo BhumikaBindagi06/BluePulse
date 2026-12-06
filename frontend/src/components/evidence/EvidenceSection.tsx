@@ -31,16 +31,34 @@ export function EvidenceSection() {
 
   return (
     <div className="section-stack">
+      <header className="hero-header">
+        <div>
+          <div className="hero-eyebrow">EVIDENCE COLLECTION</div>
+          <h1 className="hero-title">
+            Persisted evidence
+            <br />
+            from telemetry &amp; events.
+          </h1>
+          <p className="hero-subtitle">
+            Collect and normalize persisted monitoring readings and detected
+            events into idempotent database evidence records.
+          </p>
+        </div>
+
+        <div className="endpoint-badge">
+          POST /api/v1/assessments/evidence/collect
+        </div>
+      </header>
+
       <div className="notice-banner" role="note">
         <strong>Backend API Scope &amp; Limitations:</strong> Evidence collection uses{" "}
         <code>POST /api/v1/assessments/evidence/collect</code>, which normalizes
         ingested events and readings into <code>evidence_records</code> idempotently.
-        The backend does not currently provide a standalone{" "}
-        <code>GET /api/v1/assessments/evidence</code> endpoint to list previously
-        stored evidence without running a collection request. Additionally,{" "}
-        <code>water_distribution</code> (Member 1) and <code>water_quality</code>{" "}
-        (Member 2) evidence streams are awaiting upstream module integration unless
-        manually ingested.
+        The backend does not currently provide a standalone global{" "}
+        <code>GET</code> endpoint to list previously stored evidence without running
+        a collection request. Additionally, <code>water_distribution</code> (Member 1)
+        and <code>water_quality</code> (Member 2) evidence streams are awaiting
+        upstream module integration unless manually ingested.
       </div>
 
       <EvidenceCollectForm isLoading={isLoading} onSubmit={handleCollect} />

@@ -1,14 +1,5 @@
 import type { DashboardSectionId, NavigationItem } from "../types/api";
-import {
-  AlertsIcon,
-  DiagnosisIcon,
-  EvidenceIcon,
-  ImpactIcon,
-  OverviewIcon,
-  ReviewIcon,
-  SewerIcon,
-  WaterPulseLogo,
-} from "./Icons";
+import { WaterPulseLogo } from "./Icons";
 
 interface SidebarProps {
   items: NavigationItem[];
@@ -16,25 +7,6 @@ interface SidebarProps {
   onSelectSection: (id: DashboardSectionId) => void;
   isOpenMobile: boolean;
   onCloseMobile: () => void;
-}
-
-function getSectionIcon(id: DashboardSectionId) {
-  switch (id) {
-    case "overview":
-      return <OverviewIcon className="nav-icon" />;
-    case "sewer":
-      return <SewerIcon className="nav-icon" />;
-    case "evidence":
-      return <EvidenceIcon className="nav-icon" />;
-    case "diagnosis":
-      return <DiagnosisIcon className="nav-icon" />;
-    case "impact":
-      return <ImpactIcon className="nav-icon" />;
-    case "human-review":
-      return <ReviewIcon className="nav-icon" />;
-    case "alerts":
-      return <AlertsIcon className="nav-icon" />;
-  }
 }
 
 export function Sidebar({
@@ -64,14 +36,15 @@ export function Sidebar({
           </div>
           <div>
             <div className="sidebar__title">BluePulse</div>
-            <div className="sidebar__subtitle">Municipal Water Twin</div>
+            <div className="sidebar__subtitle">WATER TWIN</div>
           </div>
         </div>
 
         <nav className="sidebar__nav">
-          <div className="sidebar__group-label">Operations Console</div>
-          {items.map((item) => {
+          <div className="sidebar__group-label">OPERATIONS CONSOLE</div>
+          {items.map((item, idx) => {
             const isActive = item.id === activeSection;
+            const num = String(idx + 1).padStart(2, "0");
             return (
               <button
                 key={item.id}
@@ -82,7 +55,7 @@ export function Sidebar({
                   onCloseMobile();
                 }}
               >
-                {getSectionIcon(item.id)}
+                <span className="sidebar__item-num">{num}</span>
                 <span className="sidebar__item-label">{item.label}</span>
               </button>
             );
@@ -90,7 +63,7 @@ export function Sidebar({
         </nav>
 
         <div className="sidebar__footer">
-          <div className="sidebar__group-label">Domain Modules</div>
+          <div className="sidebar__group-label">DOMAIN MODULES</div>
           <div className="module-pill module-pill--ready">
             <span className="status-dot status-dot--ready" />
             <span>Member 3: Sewer</span>

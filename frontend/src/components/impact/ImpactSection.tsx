@@ -73,6 +73,23 @@ export function ImpactSection() {
 
   return (
     <div className="section-stack">
+      <header className="hero-header">
+        <div>
+          <div className="hero-eyebrow">IMPACT ASSESSMENT</div>
+          <h1 className="hero-title">
+            Priority scoring &amp;
+            <br />
+            operational impact.
+          </h1>
+          <p className="hero-subtitle">
+            Rule-based 0–100 priority scoring and investigation steps. Population
+            impact remains unavailable until service-area data is integrated.
+          </p>
+        </div>
+
+        <div className="endpoint-badge">GET /api/v1/assessments/impacts</div>
+      </header>
+
       <div className="notice-banner" role="note">
         <strong>Priority Scoring &amp; Population Scope:</strong> Priority scores
         (0–100) combine evidence severity (max 50), multi-domain corroboration (max

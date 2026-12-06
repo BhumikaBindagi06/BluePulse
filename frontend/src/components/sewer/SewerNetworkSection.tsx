@@ -20,11 +20,16 @@ import type {
 } from "../../types/sewer";
 import { SewerAnomaliesPanel } from "./SewerAnomaliesPanel";
 import { SewerIntegrationCards } from "./SewerIntegrationCards";
+import { SewerNetwork3D } from "./SewerNetwork3D";
 import { SewerReadingsTable } from "./SewerReadingsTable";
 import { SewerRiskPanel } from "./SewerRiskPanel";
 import { SewerScenarioBar } from "./SewerScenarioBar";
+import { SEWER_TWIN_NODES } from "./sewerTwinData";
 
 export function SewerNetworkSection() {
+  const [selectedPreviewNodeId, setSelectedPreviewNodeId] = useState("MH-104");
+  const [show3DPreview, setShow3DPreview] = useState(true);
+
   const [scenarios, setScenarios] = useState<ScenarioInfo[]>([]);
   const [sewerHealth, setSewerHealth] = useState<SewerHealthResponse | null>(null);
   const [selectedScenario, setSelectedScenario] = useState<string>("");
@@ -254,91 +259,130 @@ export function SewerNetworkSection() {
     setOffset(0);
   };
 
-  if (initLoading) {
-    return (
-      <section className="card">
-        <div className="state-box">Loading Member 3 sewer scenarios…</div>
-      </section>
-    );
-  }
+  return (
+    <div className="section-stack">
+      <header className="hero-header">
+        <div>
+          <div className="hero-eyebrow">MEMBER 3 · SEWER MODULE</div>
+          <h1 className="hero-title">
+            Sewer network
+            <br />
+            simulation &amp; risk.
+          </h1>
+          <p className="hero-subtitle">
+            Live Member 3 SWMM scenario outputs (`J1`–`J3`, `O1`, `C1`–`C3`)
+            from the FastAPI backend, plus a clearly labeled synthetic 3D
+            demonstration preview.
+          </p>
+        </div>
 
-  if (initError) {
-    return (
-      <section className="card">
-        <div className="state-box state-box--error">
-          <p>{initError}</p>
+        <div className="endpoint-badge">GET /api/v1/sewer/*</div>
+      </header>
+
+      <section className="panel">
+        <div className="panel__header">
+          <div>
+            <h2 className="panel__title">
+              Synthetic 3D Demonstration Preview (Static Topology)
+            </h2>
+            <p className="panel__subtitle">
+              Visual schematic (`MH-101`–`MH-108`, `LS-04`) using static synthetic
+              data — not Member 3&apos;s SWMM outputs or physical sensors.
+            </p>
+          </div>
           <button
             type="button"
             className="btn btn--secondary btn--sm"
-            onClick={() => void loadMetadata()}
+            onClick={() => setShow3DPreview((v) => !v)}
           >
-            Retry
+            {show3DPreview ? "Hide 3D Preview" : "Show 3D Preview"}
           </button>
         </div>
+
+        {show3DPreview && (
+          <SewerNetwork3D
+            nodes={SEWER_TWIN_NODES}
+            selectedId={selectedPreviewNodeId}
+            onSelectNode={setSelectedPreviewNodeId}
+          />
+        )}
       </section>
-    );
-  }
 
-  if (scenarios.length === 0) {
-    return (
-      <section className="card">
-        <div className="state-box">No sewer scenarios configured in backend.</div>
-      </section>
-    );
-  }
+      {initLoading ? (
+        <section className="card">
+          <div className="state-box">Loading Member 3 sewer scenarios…</div>
+        </section>
+      ) : initError ? (
+        <section className="card">
+          <div className="state-box state-box--error">
+            <p>{initError}</p>
+            <button
+              type="button"
+              className="btn btn--secondary btn--sm"
+              onClick={() => void loadMetadata()}
+            >
+              Retry
+            </button>
+          </div>
+        </section>
+      ) : scenarios.length === 0 ? (
+        <section className="card">
+          <div className="state-box">No sewer scenarios configured in backend.</div>
+        </section>
+      ) : (
+        <>
+          <SewerScenarioBar
+            scenarios={scenarios}
+            readyScenarios={sewerHealth?.simulated_scenarios_ready ?? []}
+            selectedScenario={selectedScenario}
+            onSelectScenario={handleSelectScenario}
+            onRefresh={() => setRefreshTick((t) => t + 1)}
+            isLoading={readingsLoading || anomaliesLoading || riskLoading}
+          />
 
-  return (
-    <div className="section-stack">
-      <SewerScenarioBar
-        scenarios={scenarios}
-        readyScenarios={sewerHealth?.simulated_scenarios_ready ?? []}
-        selectedScenario={selectedScenario}
-        onSelectScenario={handleSelectScenario}
-        onRefresh={() => setRefreshTick((t) => t + 1)}
-        isLoading={readingsLoading || anomaliesLoading || riskLoading}
-      />
+          <SewerRiskPanel risk={risk} isLoading={riskLoading} error={riskError} />
 
-      <SewerRiskPanel risk={risk} isLoading={riskLoading} error={riskError} />
+          <SewerIntegrationCards
+            spatial={spatial}
+            spatialLoading={spatialLoading}
+            spatialError={spatialError}
+            crossContam={crossContam}
+            crossContamLoading={crossContamLoading}
+            crossContamError={crossContamError}
+            assets={assetSummaries}
+            selectedAssetId={selectedAssetId}
+            onSelectAssetId={setSelectedAssetId}
+          />
 
-      <SewerIntegrationCards
-        spatial={spatial}
-        spatialLoading={spatialLoading}
-        spatialError={spatialError}
-        crossContam={crossContam}
-        crossContamLoading={crossContamLoading}
-        crossContamError={crossContamError}
-        assets={assetSummaries}
-        selectedAssetId={selectedAssetId}
-        onSelectAssetId={setSelectedAssetId}
-      />
+          <SewerAnomaliesPanel
+            anomalies={anomalies}
+            severityFilter={severityFilter}
+            assetFilter={assetFilter}
+            isLoading={anomaliesLoading}
+            error={anomaliesError}
+            onChangeSeverity={setSeverityFilter}
+            onChangeAsset={setAssetFilter}
+          />
 
-      <SewerAnomaliesPanel
-        anomalies={anomalies}
-        severityFilter={severityFilter}
-        assetFilter={assetFilter}
-        isLoading={anomaliesLoading}
-        error={anomaliesError}
-        onChangeSeverity={setSeverityFilter}
-        onChangeAsset={setAssetFilter}
-      />
-
-      <SewerReadingsTable
-        readings={readings}
-        resolution={resolution}
-        limit={limit}
-        offset={offset}
-        isLoading={readingsLoading}
-        error={readingsError}
-        onChangeResolution={(res) => {
-          setResolution(res);
-          setOffset(0);
-        }}
-        onChangeLimit={(newLimit) => {
-          setLimit(newLimit);
-          setOffset(0);
-        }}
-        onChangeOffset={setOffset}
-      />
+          <SewerReadingsTable
+            readings={readings}
+            resolution={resolution}
+            limit={limit}
+            offset={offset}
+            isLoading={readingsLoading}
+            error={readingsError}
+            onChangeResolution={(res) => {
+              setResolution(res);
+              setOffset(0);
+            }}
+            onChangeLimit={(newLimit) => {
+              setLimit(newLimit);
+              setOffset(0);
+            }}
+            onChangeOffset={setOffset}
+          />
+        </>
+      )}
     </div>
   );
 }

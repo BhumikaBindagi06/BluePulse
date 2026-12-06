@@ -43,6 +43,23 @@ export function DiagnosisSection() {
 
   return (
     <div className="section-stack">
+      <header className="hero-header">
+        <div>
+          <div className="hero-eyebrow">INTEGRATED DIAGNOSIS</div>
+          <h1 className="hero-title">
+            Uncertainty-aware
+            <br />
+            cross-domain diagnosis.
+          </h1>
+          <p className="hero-subtitle">
+            Synthesize persisted evidence into a structured diagnosis with
+            explicit missing-domain tracking and non-confirmation disclaimers.
+          </p>
+        </div>
+
+        <div className="endpoint-badge">POST /api/v1/assessments/diagnose</div>
+      </header>
+
       <div className="notice-banner" role="note">
         <strong>Backend API Scope &amp; Limitations:</strong> Diagnosis supports{" "}
         <code>POST /api/v1/assessments/diagnose</code> and exact-ID lookup via{" "}

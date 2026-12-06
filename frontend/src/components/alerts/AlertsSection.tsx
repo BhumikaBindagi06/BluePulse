@@ -76,6 +76,24 @@ export function AlertsSection() {
 
   return (
     <div className="section-stack">
+      <header className="hero-header">
+        <div>
+          <div className="hero-eyebrow">ALERTS &amp; EVENTS</div>
+          <h1 className="hero-title">
+            Persisted events &amp;
+            <br />
+            simulated sewer alerts.
+          </h1>
+          <p className="hero-subtitle">
+            Database-persisted detected events separated from Member 3&apos;s
+            precomputed SWMM anomaly alerts. Potential risks never confirm
+            contamination.
+          </p>
+        </div>
+
+        <div className="endpoint-badge">GET /api/v1/ingestion/events</div>
+      </header>
+
       <div className="notice-banner" role="note">
         <strong>Alerts Data Scope:</strong> The backend does not expose a single
         unified alerts endpoint. This view displays two real sources separately:{" "}
