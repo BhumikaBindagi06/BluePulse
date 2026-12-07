@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "scenario": {
+    "scenario_id": "synthetic-demand-surge-01",
+    "name": "Synthetic demand surge",
+    "description": "Illustrative demand surge at a mixed-use zone junction.",
+    "fault_type": "demand_surge",
+    "target_asset_id": "J-M03",
+    "start_time_seconds": 21600,
+    "end_time_seconds": 43200,
+    "random_seed": null,
+    "baseline_network_id": "bluepulse-synthetic-district-v1",
+    "provenance": {
+      "origin": "synthetic_example",
+      "description": "Illustrative demand multiplier for development only.",
+      "reference": null
+    },
+    "demand_multiplier": 2.0,
+    "additional_junction_ids": []
+  },
+  "baseline_simulation": {
+    "simulation_id": "b56b0aa9-7682-459a-9b55-cf7963c171b0",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "baseline",
+    "model_version": "1.0.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 900,
+      "reporting": 900
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\.four_zone_v1-ad2gt88w\\baseline\\network.inp",
+      "sha256": "eb099c12da305e4a85406268b502bf69df198683c281d51b24183063782cd41f",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "fault_simulation": {
+    "simulation_id": "09f92030-6ea6-4313-b028-470860789456",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "synthetic-demand-surge-01",
+    "model_version": "1.0.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 900,
+      "reporting": 900
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP baseline with WNTR fault",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\.four_zone_v1-ad2gt88w\\baseline\\network.inp",
+      "sha256": "eb099c12da305e4a85406268b502bf69df198683c281d51b24183063782cd41f",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "scenario_id": "synthetic-demand-surge-01",
+      "scenario_config_sha256": "9770f23f3fe4d9342dc430bb8f64e1f93dc2a0ab9f786454f02495d7e9b33550",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "scenario_warnings": []
+}

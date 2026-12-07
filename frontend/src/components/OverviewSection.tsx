@@ -123,10 +123,9 @@ export function OverviewSection({
             domain readiness.
           </h1>
           <p className="hero-subtitle">
-            Live backend health, Member 2 WNTR water-quality and Member 3 SWMM
-            sewer simulation status, and human-in-the-loop assessment
-            governance. Upstream Member 1 Water Distribution remains awaiting
-            integration.
+            Live backend health, Member 1 WNTR water-distribution digital twin,
+            Member 2 WNTR water-quality, and Member 3 SWMM sewer simulation
+            status with human-in-the-loop assessment governance.
           </p>
           <div className="form-actions">
             <button
@@ -340,16 +339,15 @@ export function OverviewSection({
                 </p>
               </div>
 
-              <div className="domain-card domain-card--awaiting">
+              <div className="domain-card domain-card--ready">
                 <div className="domain-card__top">
                   <h3>Water Distribution (Member 1)</h3>
-                  <span className="pill pill--warning">
-                    Awaiting Member 1 Integration
-                  </span>
+                  <span className="pill pill--ready">Digital Twin Live</span>
                 </div>
                 <p>
-                  Distribution network pressure (<code>water_pressure_bar</code>),
-                  pipe topology, and water-pipe proximity are not yet integrated.
+                  WNTR/EPANET hydraulic simulation, 5 fault scenarios, and 7
+                  virtual sensors are live in the Municipal Water Twin view.
+                  Authoritative GIS coordinates remain unavailable.
                 </p>
               </div>
 
@@ -381,6 +379,13 @@ export function OverviewSection({
             </div>
 
             <div className="form-actions" style={{ marginTop: "1rem" }}>
+              <button
+                type="button"
+                className="btn btn--secondary btn--sm"
+                onClick={() => onSelectSection("water-distribution")}
+              >
+                Water Distribution
+              </button>
               <button
                 type="button"
                 className="btn btn--secondary btn--sm"

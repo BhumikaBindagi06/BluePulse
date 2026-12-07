@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "simulation": {
+    "simulation_id": "12d857e8-b66d-44b0-aa54-ef86f36c1457",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "synthetic-pump-failure-01",
+    "model_version": "0.2.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 3600,
+      "reporting": 3600
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP baseline with WNTR fault",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\baseline\\synthetic_district.inp",
+      "sha256": "bfd96911f6caa833477c0bd27958b0c32526e0cb0a6147bc2da006014bee9ce9",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "scenario_id": "synthetic-pump-failure-01",
+      "scenario_config_sha256": "34e7ecfc6d23ebf00c8a41f068db4e2a2d0c4ca36250a3041adc7ce8fdc4618f",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "placement_strategy": "manual",
+  "random_seed": 74001,
+  "sensor_count": 7,
+  "sensors": [
+    {
+      "sensor_id": "PS-J01",
+      "sensor_type": "pressure",
+      "asset_id": "J-01",
+      "unit": "m",
+      "sampling_interval_seconds": 3600,
+      "noise": {
+        "distribution": "gaussian",
+        "standard_deviation": 0.05
+      },
+      "drift": {
+        "rate_per_hour": 0.002
+      },
+      "missing": {
+        "probability": 0.01,
+        "intervals": []
+      },
+      "failure": {
+        "mode": "none",
+        "start_elapsed_seconds": 0,
+        "end_elapsed_seconds": null,
+        "stuck_value": null,
+        "out_of_range_value": null
+      },
+      "valid_range": {
+        "minimum": 0.0,
+        "maximum": 100.0
+      },
+      "calibration": {
+        "status": "uncalibrated",
+        "reference": null
+      },
+      "sensor_seed": 6628198730858913496
+    },
+    {
+      "sensor_id": "PS-J03",
+      "sensor_type": "pressure",
+      "asset_id": "J-03",
+      "unit": "m",
+      "sampling_interval_seconds": 3600,
+      "noise": {
+        "distribution": "gaussian",
+        "standard_deviation": 0.05
+      },
+      "drift": {
+        "rate_per_hour": 0.002
+      },
+      "missing": {
+        "probability": 0.0,
+        "intervals": [
+          {
+            "start_elapsed_seconds": 21600,
+            "end_elapsed_seconds": 25200
+          }
+        ]
+      },
+      "failure": {
+        "mode": "none",
+        "start_elapsed_seconds": 0,
+        "end_elapsed_seconds": null,
+        "stuck_value": null,
+        "out_of_range_value": null
+      },
+      "valid_range": {
+        "minimum": -2.0,
+        "maximum": 100.0
+      },
+      "calibration": {
+        "status": "uncalibrated",
+        "reference": null
+      },
+      "sensor_seed": 11029086316358540158
+    },
+    {
+      "sensor_id": "FS-PI02",
+      "sensor_type": "flow",
+      "asset_id": "PI-02",
+      "unit": "m^3/s",
+      "sampling_interval_seconds": 3600,
+      "noise": {
+        "distribution": "gaussian",
+        "standard_deviation": 0.0001
+      },
+      "drift": {
+        "rate_per_hour": 1e-05
+      },
+      "missing": {
+        "probability": 0.01,
+        "intervals": []
+      },
+      "failure": {
+        "mode": "none",
+        "start_elapsed_seconds": 0,
+        "end_elapsed_seconds": null,
+        "stuck_value": null,
+        "out_of_range_value": null
+      },
+      "valid_range": {
+        "minimum": -0.05,
+        "maximum": 0.05
+      },
+      "calibration": {
+        "status": "uncalibrated",
+        "reference": null
+      },
+      "sensor_seed": 14355424198369341592
+    },
+    {
+      "sensor_id": "FS-PI04",
+      "sensor_type": "flow",
+      "asset_id": "PI-04",
+      "unit": "m^3/s",
+      "sampling_interval_seconds": 3600,
+      "noise": {
+        "distribution": "uniform",
+        "standard_deviation": 0.0001
+      },
+      "drift": {
+        "rate_per_hour": -1e-05
+      },
+      "missing": {
+        "probability": 0.01,
+        "intervals": []
+      },
+      "failure": {
+        "mode": "none",
+        "start_elapsed_seconds": 0,
+        "end_elapsed_seconds": null,
+        "stuck_value": null,
+        "out_of_range_value": null
+      },
+      "valid_range": {
+        "minimum": -0.05,
+        "maximum": 0.05
+      },
+      "calibration": {
+        "status": "uncalibrated",
+        "reference": null
+      },
+      "sensor_seed": 17399227991963924975
+    },
+    {
+      "sensor_id": "LS-TSTORAGE",
+      "sensor_type": "tank_level",
+      "asset_id": "T-STORAGE",
+      "unit": "m",
+      "sampling_interval_seconds": 3600,
+      "noise": {
+        "distribution": "gaussian",
+        "standard_deviation": 0.02
+      },
+      "drift": {
+        "rate_per_hour": 0.002
+      },
+      "missing": {
+        "probability": 0.01,
+        "intervals": []
+      },
+      "failure": {
+        "mode": "none",
+        "start_elapsed_seconds": 0,
+        "end_elapsed_seconds": null,
+        "stuck_value": null,
+        "out_of_range_value": null
+      },
+      "valid_range": {
+        "minimum": 0.0,
+        "maximum": 10.0
+      },
+      "calibration": {
+        "status": "uncalibrated",
+        "reference": null
+      },
+      "sensor_seed": 1088742676297538333
+    },
+    {
+      "sensor_id": "PM-P01",
+      "sensor_type": "pump_status",
+      "asset_id": "P-01",
+      "unit": "state",
+      "sampling_interval_seconds": 3600,
+      "noise": {
+        "distribution": "gaussian",
+        "standard_deviation": 0.0
+      },
+      "drift": {
+        "rate_per_hour": 0.0
+      },
+      "missing": {
+        "probability": 0.0,
+        "intervals": []
+      },
+      "failure": {
+        "mode": "none",
+        "start_elapsed_seconds": 0,
+        "end_elapsed_seconds": null,
+        "stuck_value": null,
+        "out_of_range_value": null
+      },
+      "valid_range": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reference": null
+      },
+      "sensor_seed": 11458433367218386396
+    },
+    {
+      "sensor_id": "VM-V01",
+      "sensor_type": "valve_status",
+      "asset_id": "V-01",
+      "unit": "state",
+      "sampling_interval_seconds": 3600,
+      "noise": {
+        "distribution": "gaussian",
+        "standard_deviation": 0.0
+      },
+      "drift": {
+        "rate_per_hour": 0.0
+      },
+      "missing": {
+        "probability": 0.0,
+        "intervals": []
+      },
+      "failure": {
+        "mode": "none",
+        "start_elapsed_seconds": 0,
+        "end_elapsed_seconds": null,
+        "stuck_value": null,
+        "out_of_range_value": null
+      },
+      "valid_range": null,
+      "calibration": {
+        "status": "uncalibrated",
+        "reference": null
+      },
+      "sensor_seed": 7965941648070082148
+    }
+  ]
+}

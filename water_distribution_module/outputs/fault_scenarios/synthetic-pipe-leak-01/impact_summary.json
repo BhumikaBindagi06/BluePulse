@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "synthetic-pipe-leak-01",
+  "fault_type": "pipe_leak",
+  "baseline_network_id": "bluepulse-synthetic-district-v1",
+  "simulation_id": "c42253ea-329e-4686-8f15-9eef74f97fa7",
+  "comparison_tolerance": 1e-09,
+  "affected_assets": [
+    {
+      "asset_type": "junction",
+      "asset_id": "J-01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "LEAKNODE-6F7D094A9F"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "LEAKPIPE-6F7D094A9F"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-01"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-03"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-04"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-05"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01"
+    },
+    {
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-01"
+    }
+  ],
+  "affected_asset_count": 14,
+  "most_affected_by_metric": {
+    "pressure": {
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "maximum_absolute_delta": 4.552956677775541,
+      "signed_delta": -4.552956677775541,
+      "unit": "m",
+      "timestamp": "2025-01-01T08:00:00+00:00"
+    },
+    "flow_rate": {
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "maximum_absolute_delta": 0.03561660504098236,
+      "signed_delta": 0.03561660504098236,
+      "unit": "m^3/s",
+      "timestamp": "2025-01-01T06:00:00+00:00"
+    },
+    "water_level": {
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "maximum_absolute_delta": 1.8091769786368985,
+      "signed_delta": -1.8091769786368985,
+      "unit": "m",
+      "timestamp": "2025-01-01T08:00:00+00:00"
+    }
+  },
+  "ranking_by_metric": {
+    "pressure": [
+      {
+        "asset_type": "junction",
+        "asset_id": "J-02",
+        "maximum_absolute_delta": 4.552956677775541,
+        "signed_delta": -4.552956677775541,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-03",
+        "maximum_absolute_delta": 4.544476943815326,
+        "signed_delta": -4.544476943815326,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-04",
+        "maximum_absolute_delta": 4.533851963213934,
+        "signed_delta": -4.533851963213934,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-01",
+        "maximum_absolute_delta": 4.1836472028510485,
+        "signed_delta": -4.1836472028510485,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      }
+    ],
+    "flow_rate": [
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-01",
+        "maximum_absolute_delta": 0.03561660504098236,
+        "signed_delta": 0.03561660504098236,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pump",
+        "asset_id": "P-01",
+        "maximum_absolute_delta": 0.031100771989274696,
+        "signed_delta": 0.031100771989274696,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-02",
+        "maximum_absolute_delta": 0.024359948072113974,
+        "signed_delta": 0.024359948072113974,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-05",
+        "maximum_absolute_delta": 0.012339397365277515,
+        "signed_delta": -0.012339397365277515,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "valve",
+        "asset_id": "V-01",
+        "maximum_absolute_delta": 0.011383532659485322,
+        "signed_delta": -0.011383532659485322,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-04",
+        "maximum_absolute_delta": 0.0009558647057921941,
+        "signed_delta": -0.0009558647057921941,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-03",
+        "maximum_absolute_delta": 0.0009558647057921938,
+        "signed_delta": -0.0009558647057921938,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      }
+    ],
+    "water_level": [
+      {
+        "asset_type": "tank",
+        "asset_id": "T-STORAGE",
+        "maximum_absolute_delta": 1.8091769786368985,
+        "signed_delta": -1.8091769786368985,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      }
+    ]
+  },
+  "status_changes": [],
+  "baseline_warnings": [],
+  "scenario_warnings": [
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 1.99976 m is outside configured bounds [2, 8] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 1.99976 m is outside configured bounds [2, 8] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 1.99976 m is outside configured bounds [2, 8] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 1.99976 m is outside configured bounds [2, 8] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 1.99976 m is outside configured bounds [2, 8] m"
+    }
+  ]
+}

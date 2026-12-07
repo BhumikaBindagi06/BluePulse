@@ -1,0 +1,6624 @@
+{
+  "schema_version": "1.0",
+  "metadata": {
+    "simulation_id": "fa74181d-ce30-42e3-916f-089bc6c4ac2a",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "baseline",
+    "model_version": "0.2.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 3600,
+      "reporting": 3600
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\baseline\\synthetic_district.inp",
+      "sha256": "bfd96911f6caa833477c0bd27958b0c32526e0cb0a6147bc2da006014bee9ce9"
+    }
+  },
+  "records": [
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019999276846647263,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.0,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.000999275129288435,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.000253677368164,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.00025177001953,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 12.916937828063965,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 100.91693878173828,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 10.901180267333984,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 100.90118408203125,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 11.91676139831543,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 100.91676330566406,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.000999275129288435,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.01413677353411913,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 1.255737288374803e-06,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019999276846647263,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.000252723693848,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T00:00:00+00:00",
+      "elapsed_seconds": 0,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019868575036525726,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.04580688476562,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.045806884765625,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.0008685746579430997,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.04599952697754,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.0459976196289,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 12.96268367767334,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 100.96268463134766,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 10.946927070617676,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 100.94692993164062,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 11.96249771118164,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 100.9625015258789,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0008685746579430997,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.012287750840187073,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 9.766846460479428e-07,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.4602537198225036e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011928840103792027,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019868575036525726,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.045999050140381,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T01:00:00+00:00",
+      "elapsed_seconds": 3600,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0001860351621871814,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019754953682422638,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.08561706542969,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.0856170654296875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.0007549531292170286,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.085763931274414,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.08576202392578,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.002449035644531,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.00244903564453,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 10.98669147491455,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 100.9866943359375,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.002272605895996,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.00227355957031,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0007549531292170286,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.01068034302443266,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 7.441406637553882e-07,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019754953682422638,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.085763931274414,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T02:00:00+00:00",
+      "elapsed_seconds": 7200,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019656183198094368,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.1202163696289,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.120216369628906,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.0006561822956427932,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.120338439941406,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.1203384399414,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.037023544311523,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.03702545166016,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.021257400512695,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.02125549316406,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.036837577819824,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.03683471679688,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0006561822956427932,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.009283029474318027,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 6.046142857485393e-07,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.153295983793214e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011928840103792027,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019656183198094368,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.120338439941406,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T03:00:00+00:00",
+      "elapsed_seconds": 10800,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0001860351621871814,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019570324569940567,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.15029907226562,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.150299072265625,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.0005703240167349577,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.1503849029541,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.15038299560547,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.067068099975586,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.06707000732422,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.051310539245605,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.05130767822266,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.06689167022705,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.06689453125,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0005703240167349577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.008068390190601349,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 4.1857907717712806e-07,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019570324569940567,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.150383472442627,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T04:00:00+00:00",
+      "elapsed_seconds": 14400,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.01949569210410118,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.17643737792969,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.1764373779296875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.0004956924822181463,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.176504135131836,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.17650604248047,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.09318733215332,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.09318542480469,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.077430725097656,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.07743072509766,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.093010902404785,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.09300994873047,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0004956924822181463,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.007012575399130583,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.255615297348413e-07,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.01949569210410118,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.176502704620361,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T05:00:00+00:00",
+      "elapsed_seconds": 18000,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019430821761488914,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.19916534423828,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.199165344238281,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.00043082135380245745,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.199209213256836,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.19921112060547,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.115893363952637,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.11589050292969,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.100135803222656,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.10013580322266,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.115715980529785,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.11571502685547,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.00043082135380245745,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.006094841752201319,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 2.3254393965999043e-07,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019430821761488914,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.1992082595825195,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "elapsed_seconds": 21600,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019374435767531395,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.21891021728516,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.218910217285156,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.0003744354471564293,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.21894645690918,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.21894836425781,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.135631561279297,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.13562774658203,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.119874000549316,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.119873046875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.135455131530762,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.13545227050781,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0003744354471564293,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0052971490658819675,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 1.8603516593884706e-07,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019374435767531395,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.21894645690918,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "elapsed_seconds": 25200,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.01932542771100998,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.23606872558594,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.2360687255859375,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.0003254259063396603,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.236099243164062,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.23609924316406,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.15278434753418,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.15278625488281,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.1370267868042,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.13702392578125,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.152606964111328,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.1526107788086,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0003254259063396603,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.004603809677064419,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 1.3952636379599426e-07,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.01932542771100998,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.236098766326904,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "elapsed_seconds": 28800,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019282830879092216,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.25098419189453,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.250984191894531,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.0002828285505529493,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.25101089477539,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.25100708007812,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.167695045471191,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.16769409179688,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.151937484741211,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.15193939208984,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.167508125305176,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.16751098632812,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0002828285505529493,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.004001183435320854,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 1.3952636379599426e-07,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.4602537198225036e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011928840103792027,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019282830879092216,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.251009941101074,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "elapsed_seconds": 32400,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0001860351621871814,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019245805218815804,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.26394653320312,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.263946533203125,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.00024580504395999014,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.263967514038086,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.26396942138672,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.180651664733887,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.18064880371094,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.164895057678223,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.1648941040039,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.180475234985352,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.18047332763672,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.00024580504395999014,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.003477411111816764,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 9.301758296942353e-08,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019245805218815804,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.263967037200928,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "elapsed_seconds": 36000,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.01921362802386284,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.27521514892578,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.275215148925781,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.00021362649567890912,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.275232315063477,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.27523040771484,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.191916465759277,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.1919174194336,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.176158905029297,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.17616271972656,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.191730499267578,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.19172668457031,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.00021362649567890912,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0030221801716834307,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 9.301758296942353e-08,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.4602537198225036e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011928840103792027,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.01921362802386284,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.27523136138916,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "elapsed_seconds": 39600,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0001860351621871814,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019185660406947136,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.2850112915039,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.285011291503906,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.00018565927166491747,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.285017013549805,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.28501892089844,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.201702117919922,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.20169830322266,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.185944557189941,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.18594360351562,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.20152473449707,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.20152282714844,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.00018565927166491747,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0026265268679708242,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 4.6508791484711764e-08,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019185660406947136,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.285017013549805,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "elapsed_seconds": 43200,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019161352887749672,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.29351806640625,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.29351806640625,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.0001613524800632149,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.293529510498047,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.29352569580078,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.210212707519531,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.21021270751953,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.194446563720703,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.19444274902344,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.210026741027832,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.21002960205078,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0001613524800632149,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.002282658126205206,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 4.6508791484711764e-08,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.153295983793214e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011928840103792027,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019161352887749672,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.293528079986572,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T13:00:00+00:00",
+      "elapsed_seconds": 46800,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0001860351621871814,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019140228629112244,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.30091094970703,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.300910949707031,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.00014022724644746631,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.30092430114746,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.3009262084961,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.217607498168945,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.21760559082031,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.201841354370117,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.20184326171875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.217421531677246,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.21742248535156,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.00014022724644746631,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0019837990403175354,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 4.6508791484711764e-08,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.153295983793214e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011928840103792027,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019140228629112244,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.300922870635986,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T14:00:00+00:00",
+      "elapsed_seconds": 50400,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0001860351621871814,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019121868535876274,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.30734252929688,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.307342529296875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.00012186757521703839,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.307342529296875,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.30734252929688,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.22402572631836,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.22402954101562,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.208269119262695,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.20826721191406,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.223849296569824,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.22384643554688,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.00012186757521703839,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0017240640008822083,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019121868535876274,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.3073410987854,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T15:00:00+00:00",
+      "elapsed_seconds": 54000,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019105911254882812,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.31291961669922,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.312919616699219,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.00010591097816359252,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.31293296813965,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.31293487548828,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.229616165161133,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.2296142578125,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.213859558105469,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.21385955810547,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.229430198669434,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.22943115234375,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.00010591097816359252,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0014983256114646792,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 4.6508791484711764e-08,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.4602537198225036e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011928840103792027,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019105911254882812,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.312931537628174,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T16:00:00+00:00",
+      "elapsed_seconds": 57600,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0001860351621871814,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019092043861746788,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.31777954101562,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.317779541015625,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 9.20433085411787e-05,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.317787170410156,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.31778717041016,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.234472274780273,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.2344741821289,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.218705177307129,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.21870422363281,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.234286308288574,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.23428344726562,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -9.20433085411787e-05,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0013021393679082394,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 4.6508791484711764e-08,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.153295983793214e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011928840103792027,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019092043861746788,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.317787170410156,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T17:00:00+00:00",
+      "elapsed_seconds": 61200,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0001860351621871814,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019079990684986115,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.3219985961914,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.321998596191406,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 7.999118679435924e-05,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.322002410888672,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.3219985961914,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.238685607910156,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.23868560791016,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.222928047180176,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.22293090820312,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.238509178161621,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.23851013183594,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -7.999118679435924e-05,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0011316376039758325,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019079990684986115,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.322000503540039,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T18:00:00+00:00",
+      "elapsed_seconds": 64800,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019069518893957138,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.32566833496094,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.3256683349609375,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 6.951697287149727e-05,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.325666427612305,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.32566833496094,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.242350578308105,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.24234771728516,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.226593017578125,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.22659301757812,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.24217414855957,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.24217224121094,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -6.951697287149727e-05,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0009834585944190621,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019069518893957138,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.325665473937988,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T19:00:00+00:00",
+      "elapsed_seconds": 68400,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019060414284467697,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.328857421875,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.328857421875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 6.0414127801777795e-05,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.328857421875,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.328857421875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.245540618896484,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.24554443359375,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.229774475097656,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.22977447509766,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.245354652404785,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.24535369873047,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -6.0414127801777795e-05,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0008546803728677332,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.153295983793214e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011928840103792027,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019060414284467697,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.328855991363525,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T20:00:00+00:00",
+      "elapsed_seconds": 72000,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0001860351621871814,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019052503630518913,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.33161926269531,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.3316192626953125,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 5.2503131882986054e-05,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.331619262695312,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.33161926269531,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.248303413391113,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.24830627441406,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.23254680633545,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.2325439453125,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.248126983642578,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.24812316894531,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -5.2503131882986054e-05,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0007427632808685303,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019052503630518913,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.331618785858154,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T21:00:00+00:00",
+      "elapsed_seconds": 75600,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.01904563046991825,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.33403015136719,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.3340301513671875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 4.56279594800435e-05,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.334028244018555,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.33403015136719,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.250712394714355,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.2507095336914,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.234955787658691,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.23495483398438,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.25053596496582,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.25053405761719,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -4.56279594800435e-05,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0006455000839196146,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.01904563046991825,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.3340277671813965,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T22:00:00+00:00",
+      "elapsed_seconds": 79200,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019039655104279518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.33612060546875,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.33612060546875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 3.9653012208873406e-05,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.33612060546875,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.33612060546875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.252805709838867,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.2528076171875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.237048149108887,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.23704528808594,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.252619743347168,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.25261688232422,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -3.9653012208873406e-05,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0005609722575172782,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.4602537198225036e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011928840103792027,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019039655104279518,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.33612060546875,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-01T23:00:00+00:00",
+      "elapsed_seconds": 82800,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0001860351621871814,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "reservoir",
+      "asset_id": "R-SOURCE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 96.0,
+          "unit": "m"
+        },
+        "demand": {
+          "value": -0.019034460186958313,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "metrics": {
+        "hydraulic_head": {
+          "value": 101.33793640136719,
+          "unit": "m"
+        },
+        "water_level": {
+          "value": 4.3379364013671875,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 3.4460423194104806e-05,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "junction",
+      "asset_id": "J-01",
+      "metrics": {
+        "pressure": {
+          "value": 16.337934494018555,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.33793640136719,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "junction",
+      "asset_id": "J-02",
+      "metrics": {
+        "pressure": {
+          "value": 13.254619598388672,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.2546157836914,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.005000000353902578,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "metrics": {
+        "pressure": {
+          "value": 11.238862037658691,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.23886108398438,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.003999999724328518,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "metrics": {
+        "pressure": {
+          "value": 12.254443168640137,
+          "unit": "m"
+        },
+        "hydraulic_head": {
+          "value": 101.25444030761719,
+          "unit": "m"
+        },
+        "demand": {
+          "value": 0.006000000052154064,
+          "unit": "m^3/s"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "metrics": {
+        "flow_rate": {
+          "value": -3.4460423194104806e-05,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.00048751261783763766,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.0,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "pipe",
+      "asset_id": "PI-02",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.007807583082467318,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.15905390679836273,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00013885973021388054,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "pipe",
+      "asset_id": "PI-03",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0019493314903229475,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.062048811465501785,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.151435521431267e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "pipe",
+      "asset_id": "PI-04",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0020506686996668577,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.06527445465326309,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 3.462320819380693e-05,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "pipe",
+      "asset_id": "PI-05",
+      "metrics": {
+        "flow_rate": {
+          "value": -0.0071924179792404175,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.1465219408273697,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00011927510786335915,
+          "unit": "m"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.019034460186958313,
+          "unit": "m^3/s"
+        },
+        "headloss": {
+          "value": -5.337934494018555,
+          "unit": "m"
+        },
+        "status": {
+          "value": "OPEN",
+          "unit": "state"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-01-02T00:00:00+00:00",
+      "elapsed_seconds": 86400,
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "metrics": {
+        "flow_rate": {
+          "value": 0.0008582508307881653,
+          "unit": "m^3/s"
+        },
+        "velocity": {
+          "value": 0.0485667958855629,
+          "unit": "m/s"
+        },
+        "headloss": {
+          "value": 0.00017673340335022658,
+          "unit": "m"
+        },
+        "setting": {
+          "value": 1.5,
+          "unit": "dimensionless"
+        },
+        "status": {
+          "value": "ACTIVE",
+          "unit": "state"
+        }
+      }
+    }
+  ],
+  "warnings": []
+}

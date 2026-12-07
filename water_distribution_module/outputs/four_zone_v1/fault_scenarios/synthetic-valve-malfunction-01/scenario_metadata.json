@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "scenario": {
+    "scenario_id": "synthetic-valve-malfunction-01",
+    "name": "Synthetic valve partial closure",
+    "description": "Illustrative partial closure of the residential loop TCV.",
+    "fault_type": "valve_malfunction",
+    "target_asset_id": "V-01",
+    "start_time_seconds": 21600,
+    "end_time_seconds": 43200,
+    "random_seed": null,
+    "baseline_network_id": "bluepulse-synthetic-district-v1",
+    "provenance": {
+      "origin": "synthetic_example",
+      "description": "Illustrative setting change for development only.",
+      "reference": null
+    },
+    "mode": "partial_closure",
+    "setting": 15.0
+  },
+  "baseline_simulation": {
+    "simulation_id": "b56b0aa9-7682-459a-9b55-cf7963c171b0",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "baseline",
+    "model_version": "1.0.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 900,
+      "reporting": 900
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\.four_zone_v1-ad2gt88w\\baseline\\network.inp",
+      "sha256": "eb099c12da305e4a85406268b502bf69df198683c281d51b24183063782cd41f",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "fault_simulation": {
+    "simulation_id": "c59c10a7-9ef6-45a0-ada7-e3c0ca602c6a",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "synthetic-valve-malfunction-01",
+    "model_version": "1.0.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 900,
+      "reporting": 900
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP baseline with WNTR fault",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\.four_zone_v1-ad2gt88w\\baseline\\network.inp",
+      "sha256": "eb099c12da305e4a85406268b502bf69df198683c281d51b24183063782cd41f",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "scenario_id": "synthetic-valve-malfunction-01",
+      "scenario_config_sha256": "d74d1d7d9622470e28e9d0e918e04c933f49199c6500b79eab920c0859b2be2a",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "scenario_warnings": []
+}

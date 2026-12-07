@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "network_id": "bluepulse-synthetic-district-v1",
+  "model_version": "0.2.0",
+  "status": "unavailable",
+  "geometry_export_available": false,
+  "member3_pipe_contract_ready": false,
+  "source_crs": null,
+  "target_metric_crs": null,
+  "coordinate_source": {
+    "kind": "unavailable",
+    "description": "No authoritative or field-supplied water-network GIS data is configured.",
+    "reference": null
+  },
+  "asset_coverage": {
+    "missing_node_coordinates": [
+      "J-01",
+      "J-02",
+      "J-03",
+      "J-04",
+      "R-SOURCE",
+      "T-STORAGE"
+    ],
+    "missing_pipe_geometries": [
+      "PI-01",
+      "PI-02",
+      "PI-03",
+      "PI-04",
+      "PI-05"
+    ],
+    "missing_pump_coordinates": [
+      "P-01"
+    ],
+    "missing_valve_coordinates": [
+      "V-01"
+    ],
+    "unknown_node_ids": [],
+    "unknown_pipe_ids": [],
+    "unknown_pump_ids": [],
+    "unknown_valve_ids": [],
+    "unknown_pipe_property_ids": [],
+    "unknown_junction_pressure_zone_ids": [],
+    "invalid_pipe_geometries": []
+  },
+  "missing_member3_pipe_properties": [
+    {
+      "pipe_id": "PI-01",
+      "missing": [
+        "material",
+        "pressure_zone"
+      ]
+    },
+    {
+      "pipe_id": "PI-02",
+      "missing": [
+        "material",
+        "pressure_zone"
+      ]
+    },
+    {
+      "pipe_id": "PI-03",
+      "missing": [
+        "material",
+        "pressure_zone"
+      ]
+    },
+    {
+      "pipe_id": "PI-04",
+      "missing": [
+        "material",
+        "pressure_zone"
+      ]
+    },
+    {
+      "pipe_id": "PI-05",
+      "missing": [
+        "material",
+        "pressure_zone"
+      ]
+    }
+  ],
+  "errors": [],
+  "reasons": [
+    "No authoritative GIS coordinates are configured."
+  ],
+  "notes": [
+    "WNTR node coordinates are ignored; only coordinates in this explicitly sourced configuration are considered.",
+    "Pipe routes must be supplied explicitly; lines are never inferred by connecting node coordinates."
+  ]
+}
