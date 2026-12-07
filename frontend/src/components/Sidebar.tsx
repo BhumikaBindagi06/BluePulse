@@ -72,9 +72,9 @@ export function Sidebar({
             <span className="status-dot status-dot--pending" />
             <span>Member 1: Distribution (Pending)</span>
           </div>
-          <div className="module-pill module-pill--pending">
-            <span className="status-dot status-dot--pending" />
-            <span>Member 2: Quality (Pending)</span>
+          <div className="module-pill module-pill--ready">
+            <span className="status-dot status-dot--ready" />
+            <span>Member 2: Quality</span>
           </div>
         </div>
       </aside>

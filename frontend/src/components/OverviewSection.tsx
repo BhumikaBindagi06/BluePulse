@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 
-import { API_BASE_URL } from "../services/api";
+import { API_BASE_URL, apiRequest } from "../services/api";
 import { fetchImpacts } from "../services/impactApi";
 import {
   fetchIngestedEvents,
@@ -20,9 +20,19 @@ interface OverviewSectionProps {
   onSelectSection: (section: DashboardSectionId) => void;
 }
 
+interface QualityHealthResponse {
+  module: string;
+  status: string;
+  wntr_version: string;
+  network_id: string;
+  configured_scenarios: string[];
+}
+
 interface OverviewSnapshot {
   sewerHealth: SewerHealthResponse | null;
   sewerError: string | null;
+  qualityHealth: QualityHealthResponse | null;
+  qualityError: string | null;
   readingsTotal: number | null;
   eventsTotal: number | null;
   latestEvents: EventResponse[];
@@ -38,6 +48,8 @@ export function OverviewSection({
   const [snapshot, setSnapshot] = useState<OverviewSnapshot>({
     sewerHealth: null,
     sewerError: null,
+    qualityHealth: null,
+    qualityError: null,
     readingsTotal: null,
     eventsTotal: null,
     latestEvents: [],
@@ -48,12 +60,14 @@ export function OverviewSection({
 
   const loadOverview = useCallback(async (signal?: AbortSignal) => {
     setIsLoading(true);
-    const [sewerRes, readingsRes, eventsRes, impactsRes] = await Promise.allSettled([
-      fetchSewerHealth(signal),
-      fetchIngestedReadingsSummary(1, signal),
-      fetchIngestedEvents({ limit: 5, offset: 0 }, signal),
-      fetchImpacts({ limit: 1, offset: 0 }, signal),
-    ]);
+    const [sewerRes, qualityRes, readingsRes, eventsRes, impactsRes] =
+      await Promise.allSettled([
+        fetchSewerHealth(signal),
+        apiRequest<QualityHealthResponse>("/api/v1/quality/health", { signal }),
+        fetchIngestedReadingsSummary(1, signal),
+        fetchIngestedEvents({ limit: 5, offset: 0 }, signal),
+        fetchImpacts({ limit: 1, offset: 0 }, signal),
+      ]);
 
     if (signal?.aborted) return;
 
@@ -63,6 +77,13 @@ export function OverviewSection({
         sewerRes.status === "rejected"
           ? sewerRes.reason instanceof Error
             ? sewerRes.reason.message
+            : "Unavailable"
+          : null,
+      qualityHealth: qualityRes.status === "fulfilled" ? qualityRes.value : null,
+      qualityError:
+        qualityRes.status === "rejected"
+          ? qualityRes.reason instanceof Error
+            ? qualityRes.reason.message
             : "Unavailable"
           : null,
       readingsTotal:
@@ -102,9 +123,10 @@ export function OverviewSection({
             domain readiness.
           </h1>
           <p className="hero-subtitle">
-            Live backend health, Member 3 SWMM sewer simulation status, and
-            human-in-the-loop assessment governance. Upstream Member 1 and Member 2
-            modules remain awaiting integration.
+            Live backend health, Member 2 WNTR water-quality and Member 3 SWMM
+            sewer simulation status, and human-in-the-loop assessment
+            governance. Upstream Member 1 Water Distribution remains awaiting
+            integration.
           </p>
           <div className="form-actions">
             <button
@@ -331,17 +353,29 @@ export function OverviewSection({
                 </p>
               </div>
 
-              <div className="domain-card domain-card--awaiting">
+              <div
+                className={`domain-card ${
+                  snapshot.qualityHealth?.status === "ready"
+                    ? "domain-card--ready"
+                    : "domain-card--awaiting"
+                }`}
+              >
                 <div className="domain-card__top">
                   <h3>Water Quality (Member 2)</h3>
-                  <span className="pill pill--warning">
-                    Awaiting Member 2 Integration
-                  </span>
+                  {snapshot.qualityHealth?.status === "ready" ? (
+                    <span className="pill pill--ready">Ready</span>
+                  ) : isLoading && !snapshot.qualityError ? (
+                    <span className="pill pill--warning">Checking...</span>
+                  ) : (
+                    <span className="pill pill--warning">Unavailable</span>
+                  )}
                 </div>
                 <p>
-                  Chlorine residual (<code>chlorine_residual_mg_l</code>),
-                  turbidity (<code>turbidity_ntu</code>), and quality alerts are
-                  pending PR #3 integration.
+                  <code>/api/v1/quality/*</code> endpoints and WNTR/EPANET
+                  chlorine, water-age, and virtual-sensor outputs are integrated
+                  {snapshot.qualityHealth
+                    ? ` (${snapshot.qualityHealth.configured_scenarios.length} configured scenarios).`
+                    : "."}
                 </p>
               </div>
             </div>
