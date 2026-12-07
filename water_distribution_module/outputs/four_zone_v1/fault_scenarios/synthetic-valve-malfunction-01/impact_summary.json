@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "synthetic-valve-malfunction-01",
+  "fault_type": "valve_malfunction",
+  "baseline_network_id": "bluepulse-synthetic-district-v1",
+  "simulation_id": "c59c10a7-9ef6-45a0-ada7-e3c0ca602c6a",
+  "comparison_tolerance": 1e-09,
+  "affected_assets": [
+    {
+      "asset_type": "junction",
+      "asset_id": "J-R03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-R04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-R05"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-R06"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "R-02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "R-03"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "R-05"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "R-06"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-01"
+    }
+  ],
+  "affected_asset_count": 9,
+  "most_affected_by_metric": {
+    "pressure": {
+      "asset_type": "junction",
+      "asset_id": "J-R05",
+      "maximum_absolute_delta": 1.0172273618991312e-06,
+      "signed_delta": -1.0172273618991312e-06,
+      "unit": "m",
+      "timestamp": "2025-01-01T08:15:00+00:00"
+    },
+    "flow_rate": {
+      "asset_type": "pipe",
+      "asset_id": "R-06",
+      "maximum_absolute_delta": 4.0349710042804354e-08,
+      "signed_delta": -4.0349710042804354e-08,
+      "unit": "m^3/s",
+      "timestamp": "2025-01-01T08:30:00+00:00"
+    },
+    "setting": {
+      "asset_type": "valve",
+      "asset_id": "V-01",
+      "maximum_absolute_delta": 13.5,
+      "signed_delta": 13.5,
+      "unit": "dimensionless",
+      "timestamp": "2025-01-01T06:00:00+00:00"
+    }
+  },
+  "ranking_by_metric": {
+    "pressure": [
+      {
+        "asset_type": "junction",
+        "asset_id": "J-R05",
+        "maximum_absolute_delta": 1.0172273618991312e-06,
+        "signed_delta": -1.0172273618991312e-06,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:15:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-R04",
+        "maximum_absolute_delta": 1.0072130010030378e-06,
+        "signed_delta": 1.0072130010030378e-06,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-R06",
+        "maximum_absolute_delta": 7.012794327465599e-07,
+        "signed_delta": -7.012794327465599e-07,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-R03",
+        "maximum_absolute_delta": 6.642099492637499e-07,
+        "signed_delta": 6.642099492637499e-07,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      }
+    ],
+    "flow_rate": [
+      {
+        "asset_type": "pipe",
+        "asset_id": "R-06",
+        "maximum_absolute_delta": 4.0349710042804354e-08,
+        "signed_delta": -4.0349710042804354e-08,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:30:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "R-03",
+        "maximum_absolute_delta": 4.0349710042370673e-08,
+        "signed_delta": -4.0349710042370673e-08,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:15:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "R-05",
+        "maximum_absolute_delta": 4.0349710042370673e-08,
+        "signed_delta": -4.0349710042370673e-08,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:15:00+00:00"
+      },
+      {
+        "asset_type": "valve",
+        "asset_id": "V-01",
+        "maximum_absolute_delta": 4.0349710042350345e-08,
+        "signed_delta": -4.0349710042350345e-08,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:30:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "R-02",
+        "maximum_absolute_delta": 4.034971004193699e-08,
+        "signed_delta": -4.034971004193699e-08,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:15:00+00:00"
+      }
+    ],
+    "setting": [
+      {
+        "asset_type": "valve",
+        "asset_id": "V-01",
+        "maximum_absolute_delta": 13.5,
+        "signed_delta": 13.5,
+        "unit": "dimensionless",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      }
+    ]
+  },
+  "status_changes": [],
+  "baseline_warnings": [],
+  "scenario_warnings": []
+}

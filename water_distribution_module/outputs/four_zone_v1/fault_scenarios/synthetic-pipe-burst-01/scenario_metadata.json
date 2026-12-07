@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0",
+  "scenario": {
+    "scenario_id": "synthetic-pipe-burst-01",
+    "name": "Synthetic pipe burst",
+    "description": "Development example of a 75 mm burst opening on PI-03.",
+    "fault_type": "pipe_burst",
+    "target_asset_id": "PI-03",
+    "start_time_seconds": 21600,
+    "end_time_seconds": 43200,
+    "random_seed": null,
+    "baseline_network_id": "bluepulse-synthetic-district-v1",
+    "provenance": {
+      "origin": "synthetic_example",
+      "description": "Illustrative parameter values for development only.",
+      "reference": null
+    },
+    "location_fraction": 0.5,
+    "opening_diameter_m": 0.075,
+    "discharge_coefficient": 0.75,
+    "leak_elevation_m": null
+  },
+  "baseline_simulation": {
+    "simulation_id": "b56b0aa9-7682-459a-9b55-cf7963c171b0",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "baseline",
+    "model_version": "1.0.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 900,
+      "reporting": 900
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\.four_zone_v1-ad2gt88w\\baseline\\network.inp",
+      "sha256": "eb099c12da305e4a85406268b502bf69df198683c281d51b24183063782cd41f",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "fault_simulation": {
+    "simulation_id": "f2421f9e-82f3-4dba-a2d3-243efbc3c46f",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "synthetic-pipe-burst-01",
+    "model_version": "1.0.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 900,
+      "reporting": 900
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP baseline with WNTR fault",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\.four_zone_v1-ad2gt88w\\baseline\\network.inp",
+      "sha256": "eb099c12da305e4a85406268b502bf69df198683c281d51b24183063782cd41f",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "scenario_id": "synthetic-pipe-burst-01",
+      "scenario_config_sha256": "15f048cfb70bf2cb0fd5ab624fe0dcd782868b340c0a5dd7f8696f324bcdca47",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "scenario_warnings": [
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T08:15:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T08:30:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T08:45:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T09:15:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T09:30:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T09:45:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:15:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:30:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:45:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:15:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:30:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:45:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    }
+  ]
+}

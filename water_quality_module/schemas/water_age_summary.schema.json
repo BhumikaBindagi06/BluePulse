@@ -1,0 +1,45 @@
+{
+  "$defs": {
+    "WaterAgeSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "mean_age_hours": {
+          "minimum": 0,
+          "title": "Mean Age Hours",
+          "type": "number"
+        },
+        "maximum_age_hours": {
+          "minimum": 0,
+          "title": "Maximum Age Hours",
+          "type": "number"
+        },
+        "threshold_hours": {
+          "exclusiveMinimum": 0,
+          "title": "Threshold Hours",
+          "type": "number"
+        },
+        "exceeds_threshold": {
+          "title": "Exceeds Threshold",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "location_id",
+        "mean_age_hours",
+        "maximum_age_hours",
+        "threshold_hours",
+        "exceeds_threshold"
+      ],
+      "title": "WaterAgeSummary",
+      "type": "object"
+    }
+  },
+  "items": {
+    "$ref": "#/$defs/WaterAgeSummary"
+  },
+  "type": "array"
+}

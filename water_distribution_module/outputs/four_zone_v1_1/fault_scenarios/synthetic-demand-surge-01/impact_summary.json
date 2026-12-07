@@ -1,0 +1,408 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "synthetic-demand-surge-01",
+  "fault_type": "demand_surge",
+  "baseline_network_id": "bluepulse-synthetic-district-v1",
+  "simulation_id": "f3f8cf58-b85d-46a5-b782-ca71e7faa42a",
+  "comparison_tolerance": 0.001,
+  "affected_assets": [
+    {
+      "asset_type": "junction",
+      "asset_id": "J-01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-M03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-M04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-M05"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-P01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-P02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "FEED-M"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "M-02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "M-03"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "M-04"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "M-05"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "M-06"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PD-01"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PD-02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-01"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-03"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-04"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-TANK"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-02"
+    },
+    {
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-M"
+    }
+  ],
+  "affected_asset_count": 30,
+  "most_affected_by_metric": {
+    "pressure": {
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "maximum_absolute_delta": 0.08585830278688888,
+      "signed_delta": -0.08585830278688888,
+      "unit": "m",
+      "timestamp": "2025-01-01T11:45:00+00:00"
+    },
+    "flow_rate": {
+      "asset_type": "pipe",
+      "asset_id": "FEED-M",
+      "maximum_absolute_delta": 0.0019000000000000024,
+      "signed_delta": 0.0019000000000000024,
+      "unit": "m^3/s",
+      "timestamp": "2025-01-01T09:00:00+00:00"
+    },
+    "water_level": {
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "maximum_absolute_delta": 0.06179962401182593,
+      "signed_delta": -0.06179962401182593,
+      "unit": "m",
+      "timestamp": "2025-01-01T12:00:00+00:00"
+    }
+  },
+  "ranking_by_metric": {
+    "pressure": [
+      {
+        "asset_type": "junction",
+        "asset_id": "J-04",
+        "maximum_absolute_delta": 0.08585830278688888,
+        "signed_delta": -0.08585830278688888,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H04",
+        "maximum_absolute_delta": 0.06735494710814294,
+        "signed_delta": -0.06735494710814294,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-03",
+        "maximum_absolute_delta": 0.06291441704549072,
+        "signed_delta": -0.06291441704549072,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H03",
+        "maximum_absolute_delta": 0.06291441704549072,
+        "signed_delta": -0.06291441704549072,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-02",
+        "maximum_absolute_delta": 0.06282729099126527,
+        "signed_delta": -0.06282729099126527,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H02",
+        "maximum_absolute_delta": 0.06282729099126527,
+        "signed_delta": -0.06282729099126527,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-01",
+        "maximum_absolute_delta": 0.06032451213265233,
+        "signed_delta": -0.06032451213265233,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H01",
+        "maximum_absolute_delta": 0.06032451213265233,
+        "signed_delta": -0.06032451213265233,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-P01",
+        "maximum_absolute_delta": 0.059326796388035064,
+        "signed_delta": -0.059326796388035064,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-P02",
+        "maximum_absolute_delta": 0.059326796388035064,
+        "signed_delta": -0.059326796388035064,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-M03",
+        "maximum_absolute_delta": 0.0243227531701109,
+        "signed_delta": -0.0243227531701109,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:15:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-M04",
+        "maximum_absolute_delta": 0.01904086676589145,
+        "signed_delta": -0.01904086676589145,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:15:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-M05",
+        "maximum_absolute_delta": 0.018297807336608685,
+        "signed_delta": -0.018297807336608685,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:15:00+00:00"
+      }
+    ],
+    "flow_rate": [
+      {
+        "asset_type": "pipe",
+        "asset_id": "FEED-M",
+        "maximum_absolute_delta": 0.0019000000000000024,
+        "signed_delta": 0.0019000000000000024,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T09:00:00+00:00"
+      },
+      {
+        "asset_type": "valve",
+        "asset_id": "V-M",
+        "maximum_absolute_delta": 0.0019000000000000024,
+        "signed_delta": 0.0019000000000000024,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T09:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-TANK",
+        "maximum_absolute_delta": 0.0017759110551119634,
+        "signed_delta": 0.0017759110551119634,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-03",
+        "maximum_absolute_delta": 0.0017204782691652356,
+        "signed_delta": 0.0017204782691652356,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "M-02",
+        "maximum_absolute_delta": 0.0012721196611854002,
+        "signed_delta": 0.0012721196611854002,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:15:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-04",
+        "maximum_absolute_delta": 0.0006753820321908233,
+        "signed_delta": -0.0006753820321908233,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "M-03",
+        "maximum_absolute_delta": 0.0006344740476808075,
+        "signed_delta": -0.0006344740476808075,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "M-05",
+        "maximum_absolute_delta": 0.0006344740476808075,
+        "signed_delta": -0.0006344740476808075,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "M-04",
+        "maximum_absolute_delta": 0.0006344740476808074,
+        "signed_delta": -0.0006344740476808074,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "M-06",
+        "maximum_absolute_delta": 0.0006344740476808071,
+        "signed_delta": -0.0006344740476808071,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-01",
+        "maximum_absolute_delta": 0.000463812191883229,
+        "signed_delta": 0.000463812191883229,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-02",
+        "maximum_absolute_delta": 0.0004638121918832267,
+        "signed_delta": 0.0004638121918832267,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      },
+      {
+        "asset_type": "pump",
+        "asset_id": "P-01",
+        "maximum_absolute_delta": 0.00045705676146979776,
+        "signed_delta": 0.00045705676146979776,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "pump",
+        "asset_id": "P-02",
+        "maximum_absolute_delta": 0.00045705676146979776,
+        "signed_delta": 0.00045705676146979776,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PD-01",
+        "maximum_absolute_delta": 0.00045705676146979776,
+        "signed_delta": 0.00045705676146979776,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PD-02",
+        "maximum_absolute_delta": 0.00045705676146979776,
+        "signed_delta": 0.00045705676146979776,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      }
+    ],
+    "water_level": [
+      {
+        "asset_type": "tank",
+        "asset_id": "T-STORAGE",
+        "maximum_absolute_delta": 0.06179962401182593,
+        "signed_delta": -0.06179962401182593,
+        "unit": "m",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      }
+    ]
+  },
+  "status_changes": [],
+  "baseline_warnings": [],
+  "scenario_warnings": []
+}

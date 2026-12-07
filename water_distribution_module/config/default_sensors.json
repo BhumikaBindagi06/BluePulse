@@ -1,0 +1,31 @@
+{
+  "placement_strategy": "manual",
+  "random_seed": 74001,
+  "sensors": [
+    { "sensor_id": "PS-R-IN", "sensor_type": "pressure", "asset_id": "J-R02", "unit": "m", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.04 }, "drift": { "rate_per_hour": 0.001 } },
+    { "sensor_id": "PS-R-OUT", "sensor_type": "pressure", "asset_id": "J-R05", "unit": "m", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.04 }, "drift": { "rate_per_hour": 0.001 }, "missing": { "probability": 0.0, "intervals": [{ "start_elapsed_seconds": 21600, "end_elapsed_seconds": 25200 }] } },
+    { "sensor_id": "PS-C-IN", "sensor_type": "pressure", "asset_id": "J-C02", "unit": "m", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.04 }, "drift": { "rate_per_hour": 0.001 } },
+    { "sensor_id": "PS-C-OUT", "sensor_type": "pressure", "asset_id": "J-C05", "unit": "m", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.04 }, "drift": { "rate_per_hour": 0.001 } },
+    { "sensor_id": "PS-I-IN", "sensor_type": "pressure", "asset_id": "J-I02", "unit": "m", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.04 }, "drift": { "rate_per_hour": 0.001 } },
+    { "sensor_id": "PS-I-OUT", "sensor_type": "pressure", "asset_id": "J-I05", "unit": "m", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.04 }, "drift": { "rate_per_hour": 0.001 } },
+    { "sensor_id": "PS-M-IN", "sensor_type": "pressure", "asset_id": "J-M02", "unit": "m", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.04 }, "drift": { "rate_per_hour": 0.001 } },
+    { "sensor_id": "PS-M-OUT", "sensor_type": "pressure", "asset_id": "J-M05", "unit": "m", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.04 }, "drift": { "rate_per_hour": 0.001 } },
+
+    { "sensor_id": "FS-FEED-R", "sensor_type": "flow", "asset_id": "PI-05", "unit": "m^3/s", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.00005 }, "drift": { "rate_per_hour": 0.000005 } },
+    { "sensor_id": "FS-FEED-C", "sensor_type": "flow", "asset_id": "FEED-C", "unit": "m^3/s", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.00005 }, "drift": { "rate_per_hour": 0.000005 } },
+    { "sensor_id": "FS-FEED-I", "sensor_type": "flow", "asset_id": "FEED-I", "unit": "m^3/s", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.00005 }, "drift": { "rate_per_hour": 0.000005 }, "failure": { "mode": "disconnected", "start_elapsed_seconds": 43200, "end_elapsed_seconds": 45000 } },
+    { "sensor_id": "FS-FEED-M", "sensor_type": "flow", "asset_id": "FEED-M", "unit": "m^3/s", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.00005 }, "drift": { "rate_per_hour": 0.000005 } },
+    { "sensor_id": "FS-P-01", "sensor_type": "flow", "asset_id": "PD-01", "unit": "m^3/s", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.00005 }, "drift": { "rate_per_hour": 0.000005 } },
+    { "sensor_id": "FS-P-02", "sensor_type": "flow", "asset_id": "PD-02", "unit": "m^3/s", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.00005 }, "drift": { "rate_per_hour": 0.000005 } },
+
+    { "sensor_id": "LS-TANK", "sensor_type": "tank_level", "asset_id": "T-STORAGE", "unit": "m", "sampling_interval_seconds": 900, "noise": { "standard_deviation": 0.02 }, "drift": { "rate_per_hour": 0.0005 } },
+    { "sensor_id": "PM-P-01", "sensor_type": "pump_status", "asset_id": "P-01", "unit": "state", "sampling_interval_seconds": 900 },
+    { "sensor_id": "PM-P-02", "sensor_type": "pump_status", "asset_id": "P-02", "unit": "state", "sampling_interval_seconds": 900 },
+    { "sensor_id": "VM-V-R", "sensor_type": "valve_status", "asset_id": "V-R", "unit": "state", "sampling_interval_seconds": 900 },
+    { "sensor_id": "VM-V-C", "sensor_type": "valve_status", "asset_id": "V-C", "unit": "state", "sampling_interval_seconds": 900 },
+    { "sensor_id": "VM-V-I", "sensor_type": "valve_status", "asset_id": "V-I", "unit": "state", "sampling_interval_seconds": 900 },
+    { "sensor_id": "VM-V-M", "sensor_type": "valve_status", "asset_id": "V-M", "unit": "state", "sampling_interval_seconds": 900 },
+    { "sensor_id": "VM-V-01", "sensor_type": "valve_status", "asset_id": "V-01", "unit": "state", "sampling_interval_seconds": 900 },
+    { "sensor_id": "VM-V-02", "sensor_type": "valve_status", "asset_id": "V-02", "unit": "state", "sampling_interval_seconds": 900 }
+  ]
+}

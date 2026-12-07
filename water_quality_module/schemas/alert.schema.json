@@ -1,0 +1,214 @@
+{
+  "$defs": {
+    "SensorProvenance": {
+      "additionalProperties": false,
+      "properties": {
+        "sensor_id": {
+          "title": "Sensor Id",
+          "type": "string"
+        },
+        "location_id": {
+          "title": "Location Id",
+          "type": "string"
+        },
+        "method": {
+          "enum": [
+            "direct_epanet_result",
+            "inverse_pipe_path_distance"
+          ],
+          "title": "Method",
+          "type": "string"
+        },
+        "model_version": {
+          "title": "Model Version",
+          "type": "string"
+        },
+        "scenario_id": {
+          "title": "Scenario Id",
+          "type": "string"
+        },
+        "network_id": {
+          "title": "Network Id",
+          "type": "string"
+        },
+        "config_sha256": {
+          "pattern": "^[a-f0-9]{64}$",
+          "title": "Config Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sensor_id",
+        "location_id",
+        "method",
+        "model_version",
+        "scenario_id",
+        "network_id",
+        "config_sha256"
+      ],
+      "title": "SensorProvenance",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "alert_id": {
+      "title": "Alert Id",
+      "type": "string"
+    },
+    "scenario_id": {
+      "title": "Scenario Id",
+      "type": "string"
+    },
+    "timestamp": {
+      "format": "date-time",
+      "title": "Timestamp",
+      "type": "string"
+    },
+    "location_id": {
+      "title": "Location Id",
+      "type": "string"
+    },
+    "network_type": {
+      "const": "quality",
+      "default": "quality",
+      "title": "Network Type",
+      "type": "string"
+    },
+    "measurement_type": {
+      "enum": [
+        "chlorine_residual",
+        "simulated_contaminant_tracer"
+      ],
+      "title": "Measurement Type",
+      "type": "string"
+    },
+    "observed_value": {
+      "title": "Observed Value",
+      "type": "number"
+    },
+    "unit": {
+      "const": "mg/L",
+      "title": "Unit",
+      "type": "string"
+    },
+    "baseline_value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Baseline Value"
+    },
+    "threshold": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Threshold"
+    },
+    "severity": {
+      "enum": [
+        "info",
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "title": "Severity",
+      "type": "string"
+    },
+    "detection_method": {
+      "enum": [
+        "threshold",
+        "rolling_zscore"
+      ],
+      "title": "Detection Method",
+      "type": "string"
+    },
+    "summary": {
+      "title": "Summary",
+      "type": "string"
+    },
+    "evidence": {
+      "additionalProperties": true,
+      "title": "Evidence",
+      "type": "object"
+    },
+    "sensor_provenance": {
+      "$ref": "#/$defs/SensorProvenance"
+    },
+    "uncertainty": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Uncertainty"
+    },
+    "status": {
+      "enum": [
+        "generated",
+        "detected",
+        "assessed",
+        "reviewed",
+        "resolved",
+        "closed"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "model_version": {
+      "title": "Model Version",
+      "type": "string"
+    },
+    "synthetic": {
+      "title": "Synthetic",
+      "type": "boolean"
+    },
+    "disclaimer": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Disclaimer"
+    }
+  },
+  "required": [
+    "alert_id",
+    "scenario_id",
+    "timestamp",
+    "location_id",
+    "measurement_type",
+    "observed_value",
+    "unit",
+    "severity",
+    "detection_method",
+    "summary",
+    "evidence",
+    "sensor_provenance",
+    "status",
+    "model_version",
+    "synthetic"
+  ],
+  "title": "AlertRecord",
+  "type": "object"
+}

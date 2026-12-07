@@ -1,0 +1,5 @@
+location_id,phase,method,sample_count,mae_mg_l,rmse_mg_l
+10,post_warmup,leave_one_sensor_out_inverse_pipe_path_distance,3,0.9916063944498698,0.9916774408758793
+10,warmup,leave_one_sensor_out_inverse_pipe_path_distance,1,0.0,0.0
+31,post_warmup,leave_one_sensor_out_inverse_pipe_path_distance,3,0.9916063944498698,0.9916774408758793
+31,warmup,leave_one_sensor_out_inverse_pipe_path_distance,1,0.0,0.0

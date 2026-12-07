@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "scenario": {
+    "scenario_id": "synthetic-pump-failure-01",
+    "name": "Synthetic pump shutdown",
+    "description": "Development example of a timed P-01 shutdown.",
+    "fault_type": "pump_failure",
+    "target_asset_id": "P-01",
+    "start_time_seconds": 21600,
+    "end_time_seconds": 43200,
+    "random_seed": null,
+    "baseline_network_id": "bluepulse-synthetic-district-v1",
+    "provenance": {
+      "origin": "synthetic_example",
+      "description": "Illustrative failure interval for development only.",
+      "reference": null
+    },
+    "mode": "shutdown"
+  },
+  "baseline_simulation": {
+    "simulation_id": "d1f75a98-1413-4714-9394-ada8245e1d34",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "baseline",
+    "model_version": "0.2.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 3600,
+      "reporting": 3600
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\baseline\\synthetic_district.inp",
+      "sha256": "bfd96911f6caa833477c0bd27958b0c32526e0cb0a6147bc2da006014bee9ce9",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "fault_simulation": {
+    "simulation_id": "12d857e8-b66d-44b0-aa54-ef86f36c1457",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "synthetic-pump-failure-01",
+    "model_version": "0.2.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 3600,
+      "reporting": 3600
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP baseline with WNTR fault",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\baseline\\synthetic_district.inp",
+      "sha256": "bfd96911f6caa833477c0bd27958b0c32526e0cb0a6147bc2da006014bee9ce9",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "scenario_id": "synthetic-pump-failure-01",
+      "scenario_config_sha256": "34e7ecfc6d23ebf00c8a41f068db4e2a2d0c4ca36250a3041adc7ce8fdc4618f",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "scenario_warnings": [
+    {
+      "code": "pump_not_open",
+      "message": "Pump status is CLOSED",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "pump_not_open",
+      "message": "Pump status is CLOSED",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "pump_not_open",
+      "message": "Pump status is CLOSED",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 1.99997 m is outside configured bounds [2, 8] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "pump_not_open",
+      "message": "Pump status is CLOSED",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 1.99997 m is outside configured bounds [2, 8] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "pump_not_open",
+      "message": "Pump status is CLOSED",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 1.99997 m is outside configured bounds [2, 8] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "pump_not_open",
+      "message": "Pump status is CLOSED",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "message": "Tank water level 1.99997 m is outside configured bounds [2, 8] m",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "occurrences": 1,
+      "scope": "timestep"
+    }
+  ]
+}

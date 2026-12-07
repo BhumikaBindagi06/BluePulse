@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "simulation_id": "12d857e8-b66d-44b0-aa54-ef86f36c1457",
+  "network_id": "bluepulse-synthetic-district-v1",
+  "scenario_id": "synthetic-pump-failure-01",
+  "model_version": "0.2.0",
+  "random_seed": 74001,
+  "totals": {
+    "scheduled_observations": 175,
+    "valid": 50,
+    "noisy": 123,
+    "missing": 1,
+    "failed": 1,
+    "reliability": 0.9885714285714285
+  },
+  "sensors": [
+    {
+      "sensor_id": "PS-J01",
+      "sensor_type": "pressure",
+      "asset_id": "J-01",
+      "unit": "m",
+      "scheduled_observations": 25,
+      "valid": 0,
+      "noisy": 24,
+      "missing": 0,
+      "failed": 1,
+      "reliability": 0.96
+    },
+    {
+      "sensor_id": "PS-J03",
+      "sensor_type": "pressure",
+      "asset_id": "J-03",
+      "unit": "m",
+      "scheduled_observations": 25,
+      "valid": 0,
+      "noisy": 24,
+      "missing": 1,
+      "failed": 0,
+      "reliability": 0.96
+    },
+    {
+      "sensor_id": "FS-PI02",
+      "sensor_type": "flow",
+      "asset_id": "PI-02",
+      "unit": "m^3/s",
+      "scheduled_observations": 25,
+      "valid": 0,
+      "noisy": 25,
+      "missing": 0,
+      "failed": 0,
+      "reliability": 1.0
+    },
+    {
+      "sensor_id": "FS-PI04",
+      "sensor_type": "flow",
+      "asset_id": "PI-04",
+      "unit": "m^3/s",
+      "scheduled_observations": 25,
+      "valid": 0,
+      "noisy": 25,
+      "missing": 0,
+      "failed": 0,
+      "reliability": 1.0
+    },
+    {
+      "sensor_id": "LS-TSTORAGE",
+      "sensor_type": "tank_level",
+      "asset_id": "T-STORAGE",
+      "unit": "m",
+      "scheduled_observations": 25,
+      "valid": 0,
+      "noisy": 25,
+      "missing": 0,
+      "failed": 0,
+      "reliability": 1.0
+    },
+    {
+      "sensor_id": "PM-P01",
+      "sensor_type": "pump_status",
+      "asset_id": "P-01",
+      "unit": "state",
+      "scheduled_observations": 25,
+      "valid": 25,
+      "noisy": 0,
+      "missing": 0,
+      "failed": 0,
+      "reliability": 1.0
+    },
+    {
+      "sensor_id": "VM-V01",
+      "sensor_type": "valve_status",
+      "asset_id": "V-01",
+      "unit": "state",
+      "scheduled_observations": 25,
+      "valid": 25,
+      "noisy": 0,
+      "missing": 0,
+      "failed": 0,
+      "reliability": 1.0
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+project-includes = ["backend", "sewer_module", "water_quality_module", "contracts/src"]
+search-path = [".", "backend", "contracts/src"]
+python-interpreter-path = ".venv/Scripts/python.exe"

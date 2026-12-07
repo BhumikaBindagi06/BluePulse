@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "network_id": "bluepulse-synthetic-district-v1",
+  "model_version": "0.2.0",
+  "scenario_id": "baseline",
+  "simulation_id": "fa74181d-ce30-42e3-916f-089bc6c4ac2a",
+  "simulation_start": "2025-01-01T00:00:00+00:00",
+  "simulation_end": "2025-01-02T00:00:00+00:00",
+  "export_timestamp": "2026-12-05T16:53:01.741723+00:00",
+  "coordinate_source": {
+    "kind": "unavailable",
+    "description": "No authoritative or field-supplied water-network GIS data is configured.",
+    "reference": null
+  },
+  "source_crs": null,
+  "output_crs": null,
+  "geometry_export_status": "unavailable",
+  "member3_pipe_contract_ready": false,
+  "feature_counts": {
+    "water_network": 0,
+    "junctions": 0,
+    "network_assets": 0
+  },
+  "hydraulic_pressure": {
+    "source_metric": "junction pressure head from hydraulic simulation",
+    "source_unit": "m",
+    "converted_metric": "pressure",
+    "converted_unit": "bar",
+    "conversion_factor_bar_per_m": 0.0980665,
+    "mapping_rule": "Pressure remains keyed to its junction ID. A pressure zone is included only from the explicit junction_pressure_zones mapping. No junction pressure is propagated or assigned to a pipe.",
+    "missing_values": "Preserved as null/empty CSV fields; never replaced with zero.",
+    "record_count": 100
+  }
+}
