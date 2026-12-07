@@ -6,7 +6,7 @@ import json
 import tempfile
 import unittest
 from dataclasses import replace
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
@@ -25,8 +25,8 @@ from water_distribution_module.integration import (
     IntegrationService,
     build_fault_event_payload,
     build_hydraulic_reading_payloads,
-    build_sensor_reading_payloads,
     build_scenario_payload,
+    build_sensor_reading_payloads,
 )
 from water_distribution_module.network import build_network, write_inp
 from water_distribution_module.sensors import (
@@ -70,7 +70,7 @@ class IntegrationAdapterTests(unittest.TestCase):
         self.addCleanup(self.temp_directory.cleanup)
         inp_path = Path(self.temp_directory.name) / "network.inp"
         write_inp(build_network(), inp_path)
-        self.start_time = datetime(2026, 12, 5, 6, 30, tzinfo=timezone.utc)
+        self.start_time = datetime(2026, 12, 5, 6, 30, tzinfo=UTC)
         self.simulation = run_hydraulic_simulation(
             inp_path,
             SimulationConfig(

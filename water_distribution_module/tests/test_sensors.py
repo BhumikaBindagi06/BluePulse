@@ -7,7 +7,7 @@ import json
 import tempfile
 import unittest
 from dataclasses import replace
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from water_distribution_module.network import build_network, write_inp
@@ -26,7 +26,6 @@ from water_distribution_module.simulation import (
     export_results,
     run_hydraulic_simulation,
 )
-
 
 _UNITS = {
     "pressure": "m",
@@ -78,7 +77,7 @@ class VirtualSensorTests(unittest.TestCase):
         self.root = Path(self.temp_directory.name)
         inp_path = self.root / "network.inp"
         write_inp(build_network(), inp_path)
-        self.start_time = datetime(2026, 12, 5, 6, 30, tzinfo=timezone.utc)
+        self.start_time = datetime(2026, 12, 5, 6, 30, tzinfo=UTC)
         self.simulation = run_hydraulic_simulation(
             inp_path,
             SimulationConfig(
@@ -394,6 +393,16 @@ class VirtualSensorTests(unittest.TestCase):
                     "PI-02",
                     valid_range={"minimum": 0.0, "maximum": 1.0},
                     failure={"mode": "out_of_range", "out_of_range_value": 0.5},
+                )
+            )
+        with self.assertRaises(ValueError):
+            _fleet(
+                _sensor(
+                    "S-MISSING-OOR",
+                    "flow",
+                    "PI-02",
+                    valid_range={"minimum": 0.0, "maximum": 1.0},
+                    failure={"mode": "out_of_range", "out_of_range_value": None},
                 )
             )
 

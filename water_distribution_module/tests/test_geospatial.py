@@ -3,7 +3,7 @@ import json
 import tempfile
 import unittest
 from dataclasses import replace
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from pydantic import ValidationError
@@ -51,7 +51,7 @@ class GeospatialNetworkTests(unittest.TestCase):
                 network_id=_NETWORK_ID,
                 model_version=_MODEL_VERSION,
                 scenario_id="geospatial-test",
-                start_time=datetime(2026, 12, 5, 6, 30, tzinfo=timezone.utc),
+                start_time=datetime(2026, 12, 5, 6, 30, tzinfo=UTC),
                 duration_seconds=7200,
                 hydraulic_timestep_seconds=3600,
                 reporting_timestep_seconds=3600,

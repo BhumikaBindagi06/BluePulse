@@ -6,14 +6,14 @@ import csv
 import json
 import math
 from dataclasses import dataclass
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
-from typing import Annotated, Literal, Union
+from typing import Annotated, Literal
 
 import wntr
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 from pyproj import CRS, Transformer
 from pyproj.exceptions import CRSError, ProjError
-from pydantic import BaseModel, ConfigDict, Field, model_validator
 from shapely import transform as transform_geometry
 from shapely.geometry import LineString, MultiLineString, Point, mapping, shape
 
@@ -77,7 +77,7 @@ class MultiLineStringInput(StrictModel):
 
 
 PipeGeometryInput = Annotated[
-    Union[LineStringInput, MultiLineStringInput],
+    LineStringInput | MultiLineStringInput,
     Field(discriminator="type"),
 ]
 
@@ -327,10 +327,14 @@ def validate_geospatial_config(
         "errors": errors,
         "reasons": reasons,
         "notes": [
-            "WNTR node coordinates are ignored; only coordinates in this "
-            "explicitly sourced configuration are considered.",
-            "Pipe routes must be supplied explicitly; lines are never inferred "
-            "by connecting node coordinates.",
+            (
+                "WNTR node coordinates are ignored; only coordinates in this "
+                "explicitly sourced configuration are considered."
+            ),
+            (
+                "Pipe routes must be supplied explicitly; lines are never inferred "
+                "by connecting node coordinates."
+            ),
         ],
     }
 
@@ -409,7 +413,7 @@ def export_geospatial_data(
         }
 
     pressure_rows = _pressure_rows(network, simulation, config, transformer)
-    export_timestamp = datetime.now(timezone.utc).isoformat()
+    export_timestamp = datetime.now(UTC).isoformat()
     metadata: dict[str, object] = {
         "schema_version": "1.0",
         "network_id": config.network_id,

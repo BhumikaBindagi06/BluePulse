@@ -10,7 +10,7 @@ import warnings as python_warnings
 from dataclasses import dataclass
 from datetime import datetime, timedelta
 from pathlib import Path
-from typing import Annotated, Literal, Union
+from typing import Annotated, Literal
 
 import pandas as pd
 import wntr
@@ -29,12 +29,20 @@ from water_distribution_module.sensors import (
 )
 from water_distribution_module.simulation import (
     HydraulicMetric,
+    HydraulicSimulationError,
     SimulationConfig,
     SimulationResult,
     build_simulation_result_from_wntr,
 )
 
 ComparisonValue = float | str | None
+FaultType = Literal[
+    "pipe_leak",
+    "pipe_burst",
+    "pump_failure",
+    "valve_malfunction",
+    "demand_surge",
+]
 _IMPACT_RELATIVE_TOLERANCE = 1e-3
 _IMPACT_ABSOLUTE_FLOORS = {
     "m": 1e-3,
@@ -133,13 +141,7 @@ class DemandSurgeScenario(FaultScenarioBase):
 
 
 FaultScenario = Annotated[
-    Union[
-        PipeLeakScenario,
-        PipeBurstScenario,
-        PumpFailureScenario,
-        ValveMalfunctionScenario,
-        DemandSurgeScenario,
-    ],
+    PipeLeakScenario | PipeBurstScenario | PumpFailureScenario | ValveMalfunctionScenario | DemandSurgeScenario,
     Field(discriminator="fault_type"),
 ]
 
@@ -473,7 +475,7 @@ def _apply_pipe_failure(
         )
 
     digest = hashlib.sha256(
-        f"{scenario.scenario_id}:{pipe.name}".encode("utf-8")
+        f"{scenario.scenario_id}:{pipe.name}".encode()
     ).hexdigest()[:10].upper()
     leak_node_id = f"LEAKNODE-{digest}"
     downstream_pipe_id = f"LEAKPIPE-{digest}"
@@ -728,6 +730,10 @@ def _add_result_fields(
     network: wntr.network.WaterNetworkModel,
     results: SimulationResults,
 ) -> None:
+    if results.node is None:
+        raise HydraulicSimulationError("WNTR result is missing node results")
+    if results.link is None:
+        raise HydraulicSimulationError("WNTR result is missing link results")
     if "leak_demand" in results.node:
         results.node["demand"] = (
             results.node["demand"] + results.node["leak_demand"]

@@ -6,11 +6,12 @@ import csv
 import json
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 import wntr
 
+from water_distribution_module.faults import _add_result_fields
 from water_distribution_module.network import (
     build_network,
     load_inp,
@@ -21,6 +22,7 @@ from water_distribution_module.simulation import (
     HydraulicSimulationError,
     SimulationConfig,
     _extract_records,
+    build_simulation_result_from_wntr,
     export_results,
     run_hydraulic_simulation,
 )
@@ -35,7 +37,7 @@ class HydraulicSimulationTests(unittest.TestCase):
         self.root = Path(self.temp_directory.name)
         self.inp_path = self.root / "network.inp"
         write_inp(build_network(), self.inp_path)
-        self.start_time = datetime(2026, 12, 5, 6, 30, tzinfo=timezone.utc)
+        self.start_time = datetime(2026, 12, 5, 6, 30, tzinfo=UTC)
         self.config = SimulationConfig(
             network_id="bluepulse-synthetic-district-v1",
             model_version="0.1.0",
@@ -145,6 +147,38 @@ class HydraulicSimulationTests(unittest.TestCase):
         with self.assertRaisesRegex(HydraulicSimulationError, "not finite"):
             _extract_records(network, raw, [0], self.start_time)
 
+    def test_missing_result_collections_raise_hydraulic_simulation_error(self) -> None:
+        network = load_inp(self.inp_path)
+        missing_node = wntr.sim.SimulationResults()
+        missing_node.node = None
+        missing_node.link = {}
+        with self.assertRaisesRegex(HydraulicSimulationError, "missing node results"):
+            build_simulation_result_from_wntr(
+                network,
+                missing_node,
+                self.config,
+                {"format": "EPANET INP"},
+            )
+        with self.assertRaisesRegex(HydraulicSimulationError, "missing node results"):
+            _extract_records(network, missing_node, [0], self.start_time)
+        with self.assertRaisesRegex(HydraulicSimulationError, "missing node results"):
+            _add_result_fields(network, missing_node)
+
+        missing_link = wntr.sim.SimulationResults()
+        missing_link.node = {}
+        missing_link.link = None
+        with self.assertRaisesRegex(HydraulicSimulationError, "missing link results"):
+            build_simulation_result_from_wntr(
+                network,
+                missing_link,
+                self.config,
+                {"format": "EPANET INP"},
+            )
+        with self.assertRaisesRegex(HydraulicSimulationError, "missing link results"):
+            _extract_records(network, missing_link, [0], self.start_time)
+        with self.assertRaisesRegex(HydraulicSimulationError, "missing link results"):
+            _add_result_fields(network, missing_link)
+
     def test_out_of_bounds_tank_level_is_reported_without_replacement(self) -> None:
         network = load_inp(self.inp_path)
         with tempfile.TemporaryDirectory(prefix="bluepulse-hydraulic-tank-") as directory:
@@ -221,7 +255,7 @@ class HydraulicSimulationTests(unittest.TestCase):
                 network_id=model_config.network_id,
                 model_version=model_config.model_version,
                 scenario_id="baseline-stability-test",
-                start_time=datetime(2025, 1, 1, tzinfo=timezone.utc),
+                start_time=datetime(2025, 1, 1, tzinfo=UTC),
             ),
         )
         junction_pressures = [

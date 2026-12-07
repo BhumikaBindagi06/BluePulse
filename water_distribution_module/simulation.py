@@ -12,7 +12,7 @@ import uuid
 import warnings as python_warnings
 from collections import Counter
 from dataclasses import dataclass, field
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Literal
 
@@ -36,7 +36,7 @@ class SimulationConfig:
 
     network_id: str
     model_version: str
-    start_time: datetime = field(default_factory=lambda: datetime.now(timezone.utc))
+    start_time: datetime = field(default_factory=lambda: datetime.now(UTC))
     scenario_id: str = "baseline"
     duration_seconds: int | None = None
     hydraulic_timestep_seconds: int | None = None
@@ -198,15 +198,16 @@ def run_hydraulic_simulation(
         + config.start_time.second
     )
 
-    with tempfile.TemporaryDirectory(prefix="bluepulse-hydraulic-") as workdir:
-        with python_warnings.catch_warnings(record=True) as runtime_warnings:
+    with (
+        tempfile.TemporaryDirectory(prefix="bluepulse-hydraulic-") as workdir,
+        python_warnings.catch_warnings(record=True) as runtime_warnings,
+    ):
             python_warnings.simplefilter("always")
             results = wntr.sim.EpanetSimulator(network).run_sim(
                 file_prefix=str(Path(workdir) / "simulation"),
                 convergence_error=True,
             )
 
-    expected_times = list(range(0, duration + 1, reporting_step))
     provenance = {
         "format": "EPANET INP",
         "path": str(model_path),
@@ -416,6 +417,10 @@ def _validate_result_frames(
     results: SimulationResults,
     expected_times: list[int],
 ) -> None:
+    if results.node is None:
+        raise HydraulicSimulationError("WNTR result is missing node results")
+    if results.link is None:
+        raise HydraulicSimulationError("WNTR result is missing link results")
     required_node_fields = ("pressure", "head", "demand")
     required_link_fields = ("flowrate", "velocity", "headloss", "status")
     for collection_name, collection, fields, identifiers in (
@@ -460,6 +465,10 @@ def _extract_records(
 ) -> tuple[list[HydraulicRecord], list[SimulationDiagnostic]]:
     node_results = results.node
     link_results = results.link
+    if node_results is None:
+        raise HydraulicSimulationError("WNTR result is missing node results")
+    if link_results is None:
+        raise HydraulicSimulationError("WNTR result is missing link results")
     records: list[HydraulicRecord] = []
     warnings: list[SimulationDiagnostic] = []
 

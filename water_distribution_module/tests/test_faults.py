@@ -3,7 +3,7 @@ import hashlib
 import json
 import tempfile
 import unittest
-from datetime import datetime, timedelta, timezone
+from datetime import timedelta
 from pathlib import Path
 
 from pydantic import ValidationError
@@ -40,7 +40,6 @@ from water_distribution_module.simulation import (
     SimulationResult,
     export_results,
 )
-
 
 _NETWORK_ID = "bluepulse-synthetic-district-v1"
 _PROVENANCE = {

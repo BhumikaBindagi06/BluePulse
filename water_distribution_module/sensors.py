@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import itertools
 import json
 import math
 import random
@@ -89,7 +90,7 @@ class MissingConfig(StrictModel):
             self.intervals,
             key=lambda item: item.start_elapsed_seconds,
         )
-        for previous, current in zip(intervals, intervals[1:]):
+        for previous, current in itertools.pairwise(intervals):
             if current.start_elapsed_seconds < previous.end_elapsed_seconds:
                 raise ValueError("scheduled missing intervals cannot overlap")
         return self
@@ -178,6 +179,8 @@ class SensorDefinition(StrictModel):
             if self.valid_range is None:
                 raise ValueError("out_of_range failure requires a numeric valid_range")
             value = self.failure.out_of_range_value
+            if value is None:
+                raise ValueError("out_of_range failure requires an out_of_range_value")
             if self.valid_range.minimum <= value <= self.valid_range.maximum:
                 raise ValueError("out_of_range_value must be outside the sensor valid_range")
         return self
@@ -754,7 +757,7 @@ def _failed_observation(
 
 
 def _sensor_seed(random_seed: int, sensor_id: str) -> int:
-    digest = hashlib.sha256(f"{random_seed}:{sensor_id}".encode("utf-8")).digest()
+    digest = hashlib.sha256(f"{random_seed}:{sensor_id}".encode()).digest()
     return int.from_bytes(digest[:8], "big")
 
 

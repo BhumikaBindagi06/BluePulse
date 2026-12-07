@@ -10,7 +10,7 @@ import urllib.error
 import urllib.request
 from collections.abc import Callable
 from dataclasses import dataclass
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from typing import Any, Literal
 from urllib.parse import urlsplit
@@ -740,10 +740,11 @@ class IntegrationService:
                     f"Transport error: {error}",
                 )
 
-            if response.status_code in {408, 429} or 500 <= response.status_code <= 599:
-                if attempt < self.max_retries:
-                    self._sleep(self.retry_backoff_seconds * (2**attempt))
-                    continue
+            if (
+                response.status_code in {408, 429} or 500 <= response.status_code <= 599
+            ) and attempt < self.max_retries:
+                self._sleep(self.retry_backoff_seconds * (2**attempt))
+                continue
             if not 200 <= response.status_code < 300:
                 detail = _response_detail(response)
                 return SubmissionOutcome(
@@ -939,7 +940,7 @@ def _backend_scenario_name(network_id: str, scenario_id: str) -> str:
 def _timestamp(value: datetime) -> str:
     if value.tzinfo is None or value.utcoffset() is None:
         raise IntegrationAdapterError("timestamps must include a timezone")
-    return value.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
+    return value.astimezone(UTC).isoformat().replace("+00:00", "Z")
 
 
 def _idempotency_key(*identity_parts: object) -> str:
