@@ -1,0 +1,12 @@
+{
+  "type": "FeatureCollection",
+  "bluepulse_metadata": {
+    "status": "unavailable",
+    "geometry_export_available": false,
+    "reasons": [
+      "No authoritative GIS coordinates are configured."
+    ],
+    "crs": null
+  },
+  "features": []
+}

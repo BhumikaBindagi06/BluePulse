@@ -1,3 +1,5 @@
+import { lazy, Suspense } from "react";
+
 import type { BackendHealthStatus, DashboardSectionId } from "../types/api";
 import { AlertsSection } from "./alerts/AlertsSection";
 import { DiagnosisSection } from "./diagnosis/DiagnosisSection";
@@ -6,6 +8,12 @@ import { ImpactSection } from "./impact/ImpactSection";
 import { HumanReviewSection } from "./orchestration/HumanReviewSection";
 import { OverviewSection } from "./OverviewSection";
 import { SewerNetworkSection } from "./sewer/SewerNetworkSection";
+
+const WaterDistributionSection = lazy(() =>
+  import("./water-distribution/WaterDistributionSection").then((module) => ({
+    default: module.WaterDistributionSection,
+  })),
+);
 
 interface SectionContentProps {
   activeSection: DashboardSectionId;
@@ -24,6 +32,13 @@ export function SectionContent({
 
     case "sewer":
       return <SewerNetworkSection />;
+
+    case "water-distribution":
+      return (
+        <Suspense fallback={<div className="placeholder-box">Loading water distribution module...</div>}>
+          <WaterDistributionSection />
+        </Suspense>
+      );
 
     case "evidence":
       return <EvidenceSection />;

@@ -1,0 +1,179 @@
+{
+  "network_id": "bluepulse-synthetic-district-v1",
+  "model_version": "1.1.0",
+  "description": "Illustrative connected four-zone municipal distribution network; synthetic and not field calibrated.",
+  "data_classification": "synthetic_example",
+  "calibration_reference": null,
+  "headloss_formula": "H-W",
+  "epanet_flow_units": "LPS",
+  "duration_seconds": 86400,
+  "hydraulic_timestep_seconds": 900,
+  "report_timestep_seconds": 900,
+  "pattern_timestep_seconds": 3600,
+  "demand_model": "DDA",
+  "reservoirs": [
+    { "id": "R-SOURCE", "base_head_m": 75.0 }
+  ],
+  "tanks": [
+    {
+      "id": "T-STORAGE",
+      "elevation_m": 88.0,
+      "initial_level_m": 4.0,
+      "minimum_level_m": 1.0,
+      "maximum_level_m": 7.0,
+      "diameter_m": 24.0,
+      "minimum_volume_m3": 0.0
+    }
+  ],
+  "demand_patterns": [
+    {
+      "id": "PAT-RES",
+      "multipliers": [0.55, 0.5, 0.48, 0.48, 0.52, 0.65, 0.95, 1.3, 1.45, 1.2, 1.0, 0.9, 0.88, 0.88, 0.9, 0.95, 1.05, 1.3, 1.55, 1.6, 1.4, 1.15, 0.85, 0.65]
+    },
+    {
+      "id": "PAT-COM",
+      "multipliers": [0.35, 0.3, 0.28, 0.28, 0.3, 0.35, 0.55, 0.8, 1.1, 1.3, 1.45, 1.5, 1.45, 1.4, 1.35, 1.35, 1.45, 1.5, 1.25, 1.0, 0.75, 0.6, 0.45, 0.4]
+    },
+    {
+      "id": "PAT-IND",
+      "multipliers": [0.8, 0.8, 0.8, 0.8, 0.8, 0.85, 1.0, 1.2, 1.2, 1.15, 1.1, 1.1, 1.1, 1.15, 1.2, 1.2, 1.15, 1.1, 1.05, 1.0, 0.95, 0.9, 0.85, 0.8]
+    },
+    {
+      "id": "PAT-MIX",
+      "multipliers": [0.5, 0.45, 0.42, 0.42, 0.45, 0.6, 0.9, 1.25, 1.35, 1.15, 1.0, 0.95, 0.95, 0.95, 0.95, 1.0, 1.1, 1.35, 1.5, 1.55, 1.35, 1.1, 0.8, 0.6]
+    }
+  ],
+  "junctions": [
+    { "id": "J-H01", "elevation_m": 70.0, "base_demand_m3_s": 0.0 },
+    { "id": "J-H02", "elevation_m": 71.0, "base_demand_m3_s": 0.0 },
+    { "id": "J-H03", "elevation_m": 72.0, "base_demand_m3_s": 0.0 },
+    { "id": "J-H04", "elevation_m": 71.0, "base_demand_m3_s": 0.0 },
+    { "id": "J-P01", "elevation_m": 70.0, "base_demand_m3_s": 0.0 },
+    { "id": "J-P02", "elevation_m": 70.0, "base_demand_m3_s": 0.0 },
+
+    { "id": "J-01", "elevation_m": 67.0, "base_demand_m3_s": 0.0, "zone_id": "residential", "demand_pattern_id": "PAT-RES" },
+    { "id": "J-R02", "elevation_m": 67.0, "base_demand_m3_s": 0.0016, "zone_id": "residential", "demand_pattern_id": "PAT-RES" },
+    { "id": "J-R03", "elevation_m": 68.0, "base_demand_m3_s": 0.0016, "zone_id": "residential", "demand_pattern_id": "PAT-RES" },
+    { "id": "J-R04", "elevation_m": 68.0, "base_demand_m3_s": 0.0016, "zone_id": "residential", "demand_pattern_id": "PAT-RES" },
+    { "id": "J-R05", "elevation_m": 69.0, "base_demand_m3_s": 0.0016, "zone_id": "residential", "demand_pattern_id": "PAT-RES" },
+    { "id": "J-R06", "elevation_m": 68.0, "base_demand_m3_s": 0.0016, "zone_id": "residential", "demand_pattern_id": "PAT-RES" },
+
+    { "id": "J-02", "elevation_m": 66.0, "base_demand_m3_s": 0.0, "zone_id": "commercial", "demand_pattern_id": "PAT-COM" },
+    { "id": "J-C02", "elevation_m": 66.0, "base_demand_m3_s": 0.002, "zone_id": "commercial", "demand_pattern_id": "PAT-COM" },
+    { "id": "J-C03", "elevation_m": 67.0, "base_demand_m3_s": 0.002, "zone_id": "commercial", "demand_pattern_id": "PAT-COM" },
+    { "id": "J-C04", "elevation_m": 67.0, "base_demand_m3_s": 0.002, "zone_id": "commercial", "demand_pattern_id": "PAT-COM" },
+    { "id": "J-C05", "elevation_m": 68.0, "base_demand_m3_s": 0.002, "zone_id": "commercial", "demand_pattern_id": "PAT-COM" },
+    { "id": "J-C06", "elevation_m": 67.0, "base_demand_m3_s": 0.002, "zone_id": "commercial", "demand_pattern_id": "PAT-COM" },
+
+    { "id": "J-03", "elevation_m": 70.0, "base_demand_m3_s": 0.0, "zone_id": "industrial", "demand_pattern_id": "PAT-IND" },
+    { "id": "J-I02", "elevation_m": 70.0, "base_demand_m3_s": 0.0025, "zone_id": "industrial", "demand_pattern_id": "PAT-IND" },
+    { "id": "J-I03", "elevation_m": 71.0, "base_demand_m3_s": 0.0025, "zone_id": "industrial", "demand_pattern_id": "PAT-IND" },
+    { "id": "J-I04", "elevation_m": 72.0, "base_demand_m3_s": 0.0025, "zone_id": "industrial", "demand_pattern_id": "PAT-IND" },
+    { "id": "J-I05", "elevation_m": 71.0, "base_demand_m3_s": 0.0025, "zone_id": "industrial", "demand_pattern_id": "PAT-IND" },
+    { "id": "J-I06", "elevation_m": 70.0, "base_demand_m3_s": 0.0025, "zone_id": "industrial", "demand_pattern_id": "PAT-IND" },
+
+    { "id": "J-04", "elevation_m": 68.0, "base_demand_m3_s": 0.0, "zone_id": "mixed_use", "demand_pattern_id": "PAT-MIX" },
+    { "id": "J-M02", "elevation_m": 68.0, "base_demand_m3_s": 0.0019, "zone_id": "mixed_use", "demand_pattern_id": "PAT-MIX" },
+    { "id": "J-M03", "elevation_m": 69.0, "base_demand_m3_s": 0.0019, "zone_id": "mixed_use", "demand_pattern_id": "PAT-MIX" },
+    { "id": "J-M04", "elevation_m": 69.0, "base_demand_m3_s": 0.0019, "zone_id": "mixed_use", "demand_pattern_id": "PAT-MIX" },
+    { "id": "J-M05", "elevation_m": 70.0, "base_demand_m3_s": 0.0019, "zone_id": "mixed_use", "demand_pattern_id": "PAT-MIX" },
+    { "id": "J-M06", "elevation_m": 69.0, "base_demand_m3_s": 0.0019, "zone_id": "mixed_use", "demand_pattern_id": "PAT-MIX" }
+  ],
+  "pipes": [
+    { "id": "PD-01", "start_node_id": "J-P01", "end_node_id": "J-H01", "length_m": 80.0, "diameter_m": 0.3, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "PD-02", "start_node_id": "J-P02", "end_node_id": "J-H01", "length_m": 80.0, "diameter_m": 0.3, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "PI-01", "start_node_id": "J-H01", "end_node_id": "J-H02", "length_m": 450.0, "diameter_m": 0.3, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "PI-02", "start_node_id": "J-H02", "end_node_id": "J-H03", "length_m": 500.0, "diameter_m": 0.3, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "PI-03", "start_node_id": "J-H03", "end_node_id": "J-H04", "length_m": 520.0, "diameter_m": 0.3, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "PI-04", "start_node_id": "J-H04", "end_node_id": "J-H01", "length_m": 480.0, "diameter_m": 0.3, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "PI-TANK", "start_node_id": "T-STORAGE", "end_node_id": "J-H03", "length_m": 180.0, "diameter_m": 0.3, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+
+    { "id": "PI-05", "start_node_id": "J-H01", "end_node_id": "J-01", "length_m": 240.0, "diameter_m": 0.25, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "R-02", "start_node_id": "J-R02", "end_node_id": "J-R03", "length_m": 260.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "R-03", "start_node_id": "J-R03", "end_node_id": "J-R04", "length_m": 240.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "R-05", "start_node_id": "J-R05", "end_node_id": "J-R06", "length_m": 230.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "R-06", "start_node_id": "J-R06", "end_node_id": "J-R02", "length_m": 280.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+
+    { "id": "FEED-C", "start_node_id": "J-H02", "end_node_id": "J-02", "length_m": 220.0, "diameter_m": 0.25, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "C-02", "start_node_id": "J-C02", "end_node_id": "J-C03", "length_m": 250.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "C-03", "start_node_id": "J-C03", "end_node_id": "J-C04", "length_m": 240.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "C-04", "start_node_id": "J-C04", "end_node_id": "J-C05", "length_m": 260.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "C-05", "start_node_id": "J-C05", "end_node_id": "J-C06", "length_m": 230.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "C-06", "start_node_id": "J-C06", "end_node_id": "J-C02", "length_m": 280.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+
+    { "id": "FEED-I", "start_node_id": "J-H03", "end_node_id": "J-03", "length_m": 300.0, "diameter_m": 0.25, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "I-02", "start_node_id": "J-I02", "end_node_id": "J-I03", "length_m": 260.0, "diameter_m": 0.25, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "I-03", "start_node_id": "J-I03", "end_node_id": "J-I04", "length_m": 250.0, "diameter_m": 0.25, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "I-05", "start_node_id": "J-I05", "end_node_id": "J-I06", "length_m": 240.0, "diameter_m": 0.25, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "I-06", "start_node_id": "J-I06", "end_node_id": "J-I02", "length_m": 300.0, "diameter_m": 0.25, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+
+    { "id": "FEED-M", "start_node_id": "J-H04", "end_node_id": "J-04", "length_m": 240.0, "diameter_m": 0.25, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "M-02", "start_node_id": "J-M02", "end_node_id": "J-M03", "length_m": 250.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "M-03", "start_node_id": "J-M03", "end_node_id": "J-M04", "length_m": 240.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "M-04", "start_node_id": "J-M04", "end_node_id": "J-M05", "length_m": 250.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "M-05", "start_node_id": "J-M05", "end_node_id": "J-M06", "length_m": 230.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" },
+    { "id": "M-06", "start_node_id": "J-M06", "end_node_id": "J-M02", "length_m": 280.0, "diameter_m": 0.2, "roughness": 130.0, "minor_loss_coefficient": 0.0, "initial_status": "OPEN" }
+
+  ],
+  "pump_curves": [
+    {
+      "id": "PC-01",
+      "points": [
+        { "flow_m3_s": 0.0, "head_m": 18.0 },
+        { "flow_m3_s": 0.025, "head_m": 15.0 },
+        { "flow_m3_s": 0.05, "head_m": 10.0 },
+        { "flow_m3_s": 0.075, "head_m": 1.0 }
+      ]
+    }
+  ],
+  "pumps": [
+    { "id": "P-01", "start_node_id": "R-SOURCE", "end_node_id": "J-P01", "curve_id": "PC-01", "speed": 1.0, "initial_status": "OPEN" },
+    { "id": "P-02", "start_node_id": "R-SOURCE", "end_node_id": "J-P02", "curve_id": "PC-01", "speed": 1.0, "initial_status": "OPEN" }
+  ],
+  "valves": [
+    { "id": "V-R", "start_node_id": "J-01", "end_node_id": "J-R02", "diameter_m": 0.2, "valve_type": "PRV", "minor_loss_coefficient": 0.0, "initial_setting": 16.0, "initial_status": "ACTIVE" },
+    { "id": "V-C", "start_node_id": "J-02", "end_node_id": "J-C02", "diameter_m": 0.2, "valve_type": "PRV", "minor_loss_coefficient": 0.0, "initial_setting": 16.0, "initial_status": "ACTIVE" },
+    { "id": "V-I", "start_node_id": "J-03", "end_node_id": "J-I02", "diameter_m": 0.25, "valve_type": "PRV", "minor_loss_coefficient": 0.0, "initial_setting": 16.0, "initial_status": "ACTIVE" },
+    { "id": "V-M", "start_node_id": "J-04", "end_node_id": "J-M02", "diameter_m": 0.2, "valve_type": "PRV", "minor_loss_coefficient": 0.0, "initial_setting": 16.0, "initial_status": "ACTIVE" },
+    { "id": "V-01", "start_node_id": "J-R04", "end_node_id": "J-R05", "diameter_m": 0.2, "valve_type": "TCV", "minor_loss_coefficient": 0.0, "initial_setting": 1.5, "initial_status": "ACTIVE" },
+    { "id": "V-02", "start_node_id": "J-I04", "end_node_id": "J-I05", "diameter_m": 0.25, "valve_type": "TCV", "minor_loss_coefficient": 0.0, "initial_setting": 1.5, "initial_status": "ACTIVE" }
+  ],
+  "zones": [
+    {
+      "id": "residential",
+      "name": "Residential Zone",
+      "zone_type": "residential",
+      "demand_pattern_id": "PAT-RES",
+      "junction_ids": ["J-01", "J-R02", "J-R03", "J-R04", "J-R05", "J-R06"],
+      "link_ids": ["PI-05", "R-02", "R-03", "R-05", "R-06", "V-R", "V-01"],
+      "shared_link_ids": ["PI-01", "PI-04"]
+    },
+    {
+      "id": "commercial",
+      "name": "Commercial Zone",
+      "zone_type": "commercial",
+      "demand_pattern_id": "PAT-COM",
+      "junction_ids": ["J-02", "J-C02", "J-C03", "J-C04", "J-C05", "J-C06"],
+      "link_ids": ["FEED-C", "C-02", "C-03", "C-04", "C-05", "C-06", "V-C"],
+      "shared_link_ids": ["PI-01", "PI-02"]
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial Zone",
+      "zone_type": "industrial",
+      "demand_pattern_id": "PAT-IND",
+      "junction_ids": ["J-03", "J-I02", "J-I03", "J-I04", "J-I05", "J-I06"],
+      "link_ids": ["FEED-I", "I-02", "I-03", "I-05", "I-06", "V-I", "V-02"],
+      "shared_link_ids": ["PI-02", "PI-03"]
+    },
+    {
+      "id": "mixed_use",
+      "name": "Mixed-use Zone",
+      "zone_type": "mixed_use",
+      "demand_pattern_id": "PAT-MIX",
+      "junction_ids": ["J-04", "J-M02", "J-M03", "J-M04", "J-M05", "J-M06"],
+      "link_ids": ["FEED-M", "M-02", "M-03", "M-04", "M-05", "M-06", "V-M"],
+      "shared_link_ids": ["PI-03", "PI-04"]
+    }
+  ]
+}

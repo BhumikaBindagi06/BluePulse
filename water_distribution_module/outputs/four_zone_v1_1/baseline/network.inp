@@ -1,0 +1,197 @@
+[TITLE]
+
+[JUNCTIONS]
+;ID                      Elevation       Demand Pattern
+ J-H01                             70               0                            ;
+ J-H02                             71               0                            ;
+ J-H03                             72               0                            ;
+ J-H04                             71               0                            ;
+ J-P01                             70               0                            ;
+ J-P02                             70               0                            ;
+ J-01                              67               0 PAT-RES                    ;
+ J-R02                             67             1.6 PAT-RES                    ;
+ J-R03                             68             1.6 PAT-RES                    ;
+ J-R04                             68             1.6 PAT-RES                    ;
+ J-R05                             69             1.6 PAT-RES                    ;
+ J-R06                             68             1.6 PAT-RES                    ;
+ J-02                              66               0 PAT-COM                    ;
+ J-C02                             66               2 PAT-COM                    ;
+ J-C03                             67               2 PAT-COM                    ;
+ J-C04                             67               2 PAT-COM                    ;
+ J-C05                             68               2 PAT-COM                    ;
+ J-C06                             67               2 PAT-COM                    ;
+ J-03                              70               0 PAT-IND                    ;
+ J-I02                             70             2.5 PAT-IND                    ;
+ J-I03                             71             2.5 PAT-IND                    ;
+ J-I04                             72             2.5 PAT-IND                    ;
+ J-I05                             71             2.5 PAT-IND                    ;
+ J-I06                             70             2.5 PAT-IND                    ;
+ J-04                              68               0 PAT-MIX                    ;
+ J-M02                             68             1.9 PAT-MIX                    ;
+ J-M03                             69             1.9 PAT-MIX                    ;
+ J-M04                             69             1.9 PAT-MIX                    ;
+ J-M05                             70             1.9 PAT-MIX                    ;
+ J-M06                             69             1.9 PAT-MIX                    ;
+
+[RESERVOIRS]
+;ID                                   Head                  Pattern
+ R-SOURCE                          75                            ;
+
+[TANKS]
+;ID                              Elevation           Init Level            Min Level            Max Level             Diameter           Min Volume Volume Curve         Overflow
+ T-STORAGE                         88               4               1               7              24               0                                             ;
+
+[PIPES]
+;ID                   Node1                Node2                              Length             Diameter            Roughness           Minor Loss               Status
+ PD-01                J-P01                J-H01                             80             300             130               0                 Open   ;
+ PD-02                J-P02                J-H01                             80             300             130               0                 Open   ;
+ PI-01                J-H01                J-H02                            450             300             130               0                 Open   ;
+ PI-02                J-H02                J-H03                            500             300             130               0                 Open   ;
+ PI-03                J-H03                J-H04                            520             300             130               0                 Open   ;
+ PI-04                J-H04                J-H01                            480             300             130               0                 Open   ;
+ PI-TANK              T-STORAGE            J-H03                            180             300             130               0                 Open   ;
+ PI-05                J-H01                J-01                             240             250             130               0                 Open   ;
+ R-02                 J-R02                J-R03                            260             200             130               0                 Open   ;
+ R-03                 J-R03                J-R04                            240             200             130               0                 Open   ;
+ R-05                 J-R05                J-R06                            230             200             130               0                 Open   ;
+ R-06                 J-R06                J-R02                            280             200             130               0                 Open   ;
+ FEED-C               J-H02                J-02                             220             250             130               0                 Open   ;
+ C-02                 J-C02                J-C03                            250             200             130               0                 Open   ;
+ C-03                 J-C03                J-C04                            240             200             130               0                 Open   ;
+ C-04                 J-C04                J-C05                            260             200             130               0                 Open   ;
+ C-05                 J-C05                J-C06                            230             200             130               0                 Open   ;
+ C-06                 J-C06                J-C02                            280             200             130               0                 Open   ;
+ FEED-I               J-H03                J-03                             300             250             130               0                 Open   ;
+ I-02                 J-I02                J-I03                            260             250             130               0                 Open   ;
+ I-03                 J-I03                J-I04                            250             250             130               0                 Open   ;
+ I-05                 J-I05                J-I06                            240             250             130               0                 Open   ;
+ I-06                 J-I06                J-I02                            300             250             130               0                 Open   ;
+ FEED-M               J-H04                J-04                             240             250             130               0                 Open   ;
+ M-02                 J-M02                J-M03                            250             200             130               0                 Open   ;
+ M-03                 J-M03                J-M04                            240             200             130               0                 Open   ;
+ M-04                 J-M04                J-M05                            250             200             130               0                 Open   ;
+ M-05                 J-M05                J-M06                            230             200             130               0                 Open   ;
+ M-06                 J-M06                J-M02                            280             200             130               0                 Open   ;
+
+[PUMPS]
+;ID                   Node1                Node2                Properties
+ P-01                 R-SOURCE             J-P01                HEAD     PC-01                  ;
+ P-02                 R-SOURCE             J-P02                HEAD     PC-01                  ;
+
+[VALVES]
+;ID                   Node1                Node2                            Diameter Type              Setting           Minor Loss
+ V-R                  J-01                 J-R02                            200 PRV               16               0   ;
+ V-C                  J-02                 J-C02                            200 PRV               16               0   ;
+ V-I                  J-03                 J-I02                            250 PRV               16               0   ;
+ V-M                  J-04                 J-M02                            200 PRV               16               0   ;
+ V-01                 J-R04                J-R05                            200 TCV              1.5               0   ;
+ V-02                 J-I04                J-I05                            250 TCV              1.5               0   ;
+
+[TAGS]
+;type      name       tag
+
+[DEMANDS]
+;ID        Demand     Pattern
+
+[STATUS]
+;ID        Setting
+
+[PATTERNS]
+;ID        Multipliers
+
+PAT-RES 0.550000 0.500000 0.480000 0.480000 0.520000 0.650000
+PAT-RES 0.950000 1.300000 1.450000 1.200000 1.000000 0.900000
+PAT-RES 0.880000 0.880000 0.900000 0.950000 1.050000 1.300000
+PAT-RES 1.550000 1.600000 1.400000 1.150000 0.850000 0.650000
+
+PAT-COM 0.350000 0.300000 0.280000 0.280000 0.300000 0.350000
+PAT-COM 0.550000 0.800000 1.100000 1.300000 1.450000 1.500000
+PAT-COM 1.450000 1.400000 1.350000 1.350000 1.450000 1.500000
+PAT-COM 1.250000 1.000000 0.750000 0.600000 0.450000 0.400000
+
+PAT-IND 0.800000 0.800000 0.800000 0.800000 0.800000 0.850000
+PAT-IND 1.000000 1.200000 1.200000 1.150000 1.100000 1.100000
+PAT-IND 1.100000 1.150000 1.200000 1.200000 1.150000 1.100000
+PAT-IND 1.050000 1.000000 0.950000 0.900000 0.850000 0.800000
+
+PAT-MIX 0.500000 0.450000 0.420000 0.420000 0.450000 0.600000
+PAT-MIX 0.900000 1.250000 1.350000 1.150000 1.000000 0.950000
+PAT-MIX 0.950000 0.950000 0.950000 1.000000 1.100000 1.350000
+PAT-MIX 1.500000 1.550000 1.350000 1.100000 0.800000 0.600000
+
+[CURVES]
+;ID         X-Value      Y-Value
+;PUMP: PC-01
+ PC-01          0.000000    18.000000   ;
+ PC-01         25.000000    15.000000   ;
+ PC-01         50.000000    10.000000   ;
+ PC-01         75.000000     1.000000   ;
+
+
+[CONTROLS]
+
+[RULES]
+
+[ENERGY]
+GLOBAL PRICE           0.0000
+
+[EMITTERS]
+;ID        Flow coefficient
+
+[QUALITY]
+
+[SOURCES]
+;Node      Type       Quality    Pattern
+
+[REACTIONS]
+;Type           Pipe/Tank               Coefficient
+
+ ORDER BULK 1
+ ORDER TANK 1
+ ORDER WALL 1
+ GLOBAL BULK 0.0000
+ GLOBAL WALL 0.0000
+
+[MIXING]
+;Tank ID             Model Fraction
+
+[TIMES]
+DURATION             24:00:00
+HYDRAULIC TIMESTEP   00:15:00
+QUALITY TIMESTEP     00:06:00
+PATTERN TIMESTEP     01:00:00
+PATTERN START        00:00:00
+REPORT TIMESTEP      00:15:00
+REPORT START         00:00:00
+START CLOCKTIME      00:00:00 AM
+RULE TIMESTEP        00:06:00
+STATISTIC            NONE
+
+[REPORT]
+
+[OPTIONS]
+UNITS                LPS
+HEADLOSS             H-W
+SPECIFIC GRAVITY     1
+VISCOSITY            1
+TRIALS               200
+ACCURACY             0.001
+CHECKFREQ            2
+MAXCHECK             10
+UNBALANCED           STOP
+PATTERN              1
+DEMAND MULTIPLIER    1
+EMITTER EXPONENT     0.5
+QUALITY              NONE
+DIFFUSIVITY          1
+TOLERANCE            0.01
+
+[VERTICES]
+;Link      X-Coord    Y-Coord
+
+[LABELS]
+
+[BACKDROP]
+UNITS    NONE
+
+[END]

@@ -40,6 +40,18 @@ export function SewerIcon(props: IconProps) {
   );
 }
 
+export function DistributionIcon(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} {...props}>
+      <circle cx="5" cy="12" r="2" />
+      <circle cx="12" cy="5" r="2" />
+      <circle cx="19" cy="12" r="2" />
+      <circle cx="12" cy="19" r="2" />
+      <path strokeLinecap="round" d="m6.6 10.5 3.8-4M13.6 6.5l3.8 4M17.4 13.5l-3.8 4m-3.2 0-3.8-4" />
+    </svg>
+  );
+}
+
 export function EvidenceIcon(props: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} {...props}>

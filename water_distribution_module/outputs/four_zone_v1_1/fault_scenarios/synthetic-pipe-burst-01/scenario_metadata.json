@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "scenario": {
+    "scenario_id": "synthetic-pipe-burst-01",
+    "name": "Synthetic pipe burst",
+    "description": "Development example of a 75 mm burst opening on PI-03.",
+    "fault_type": "pipe_burst",
+    "target_asset_id": "PI-03",
+    "start_time_seconds": 21600,
+    "end_time_seconds": 43200,
+    "random_seed": null,
+    "baseline_network_id": "bluepulse-synthetic-district-v1",
+    "provenance": {
+      "origin": "synthetic_example",
+      "description": "Illustrative parameter values for development only.",
+      "reference": null
+    },
+    "location_fraction": 0.5,
+    "opening_diameter_m": 0.075,
+    "discharge_coefficient": 0.75,
+    "leak_elevation_m": null
+  },
+  "baseline_simulation": {
+    "simulation_id": "5cb18b80-4273-4be7-a76d-5358d56c2a7c",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "baseline",
+    "model_version": "1.1.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 900,
+      "reporting": 900
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\four_zone_v1_1\\baseline\\network.inp",
+      "sha256": "b0c66e3cc1ea38da1418799e289c580c8b1b16a7f3b3e6badd2193301565aa28",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "fault_simulation": {
+    "simulation_id": "158008a0-b76d-4cdc-a2b8-69fa141483a6",
+    "network_id": "bluepulse-synthetic-district-v1",
+    "scenario_id": "synthetic-pipe-burst-01",
+    "model_version": "1.1.0",
+    "simulation_start": "2025-01-01T00:00:00+00:00",
+    "simulation_end": "2025-01-02T00:00:00+00:00",
+    "duration_seconds": 86400,
+    "time_resolution_seconds": {
+      "hydraulic": 900,
+      "reporting": 900
+    },
+    "input_model_provenance": {
+      "format": "EPANET INP baseline with WNTR fault",
+      "path": "C:\\Users\\Ananya Tilgul\\OneDrive\\Desktop\\BluePulse\\BluePulse\\water_distribution_module\\outputs\\four_zone_v1_1\\baseline\\network.inp",
+      "sha256": "b0c66e3cc1ea38da1418799e289c580c8b1b16a7f3b3e6badd2193301565aa28",
+      "simulator": "WNTRSimulator",
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "scenario_id": "synthetic-pipe-burst-01",
+      "scenario_config_sha256": "15f048cfb70bf2cb0fd5ab624fe0dcd782868b340c0a5dd7f8696f324bcdca47",
+      "link_headloss_derivation": "start-node hydraulic head minus end-node hydraulic head; signed energy difference from WNTR result heads",
+      "junction_demand_includes_leakage": "true"
+    }
+  },
+  "scenario_warnings": []
+}

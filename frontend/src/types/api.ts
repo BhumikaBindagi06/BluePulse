@@ -3,6 +3,7 @@
 export type DashboardSectionId =
   | "overview"
   | "sewer"
+  | "water-distribution"
   | "evidence"
   | "diagnosis"
   | "impact"

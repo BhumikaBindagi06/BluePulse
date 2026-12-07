@@ -1,0 +1,87 @@
+{
+  "baseline_network_id": "bluepulse-synthetic-district-v1",
+  "model_version": "1.1.0",
+  "simulation_start": "2025-01-01T00:00:00Z",
+  "scenarios": [
+    {
+      "scenario_id": "synthetic-pipe-leak-01",
+      "name": "Synthetic pipe leakage",
+      "description": "Development example of a timed leak on PI-02.",
+      "fault_type": "pipe_leak",
+      "target_asset_id": "PI-02",
+      "start_time_seconds": 21600,
+      "end_time_seconds": 43200,
+      "location_fraction": 0.5,
+      "opening_area_m2": 0.003,
+      "discharge_coefficient": 0.75,
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "provenance": {
+        "origin": "synthetic_example",
+        "description": "Illustrative parameter values for development only."
+      }
+    },
+    {
+      "scenario_id": "synthetic-pipe-burst-01",
+      "name": "Synthetic pipe burst",
+      "description": "Development example of a 75 mm burst opening on PI-03.",
+      "fault_type": "pipe_burst",
+      "target_asset_id": "PI-03",
+      "start_time_seconds": 21600,
+      "end_time_seconds": 43200,
+      "location_fraction": 0.5,
+      "opening_diameter_m": 0.075,
+      "discharge_coefficient": 0.75,
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "provenance": {
+        "origin": "synthetic_example",
+        "description": "Illustrative parameter values for development only."
+      }
+    },
+    {
+      "scenario_id": "synthetic-pump-failure-01",
+      "name": "Synthetic pump shutdown",
+      "description": "Development example of a timed P-01 shutdown.",
+      "fault_type": "pump_failure",
+      "target_asset_id": "P-01",
+      "mode": "shutdown",
+      "start_time_seconds": 21600,
+      "end_time_seconds": 43200,
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "provenance": {
+        "origin": "synthetic_example",
+        "description": "Illustrative failure interval for development only."
+      }
+    },
+    {
+      "scenario_id": "synthetic-valve-malfunction-01",
+      "name": "Residential pressure valve setting fault",
+      "description": "Illustrative mis-setting of the residential zone pressure-reducing valve.",
+      "fault_type": "valve_malfunction",
+      "target_asset_id": "V-R",
+      "mode": "incorrect_setting",
+      "setting": 10.0,
+      "start_time_seconds": 21600,
+      "end_time_seconds": 43200,
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "provenance": {
+        "origin": "synthetic_example",
+        "description": "Illustrative setting change for development only."
+      }
+    },
+    {
+      "scenario_id": "synthetic-demand-surge-01",
+      "name": "Synthetic demand surge",
+      "description": "Illustrative demand surge at a mixed-use zone junction.",
+      "fault_type": "demand_surge",
+      "target_asset_id": "J-M03",
+      "demand_multiplier": 2.0,
+      "start_time_seconds": 21600,
+      "end_time_seconds": 43200,
+      "baseline_network_id": "bluepulse-synthetic-district-v1",
+      "provenance": {
+        "origin": "synthetic_example",
+        "description": "Illustrative demand multiplier for development only."
+      }
+    }
+  ]
+}

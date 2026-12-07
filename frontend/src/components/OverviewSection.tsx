@@ -250,14 +250,14 @@ export function OverviewSection({
             </p>
           </div>
 
-          <div className="domain-card domain-card--awaiting">
+          <div className="domain-card domain-card--ready">
             <div className="domain-card__top">
               <h3>Water Distribution (Member 1)</h3>
-              <span className="pill pill--warning">Awaiting Member 1 Integration</span>
+              <span className="pill pill--ready">Digital Twin Live</span>
             </div>
             <p>
-              Distribution network pressure (<code>water_pressure_bar</code>), pipe
-              topology, and water-pipe proximity fields are not yet integrated.
+              WNTR/EPANET hydraulic simulation, 5 fault scenarios, and 7 virtual sensors
+              are live in the Municipal Water Twin view. Authoritative GIS coordinates remain unavailable.
             </p>
           </div>
 

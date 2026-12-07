@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "synthetic-demand-surge-01",
+  "fault_type": "demand_surge",
+  "baseline_network_id": "bluepulse-synthetic-district-v1",
+  "simulation_id": "7c6c95f4-8bed-4087-a902-bc5a8e39c589",
+  "comparison_tolerance": 1e-09,
+  "affected_assets": [
+    {
+      "asset_type": "junction",
+      "asset_id": "J-01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-04"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-01"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-03"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-04"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-05"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01"
+    },
+    {
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-01"
+    }
+  ],
+  "affected_asset_count": 12,
+  "most_affected_by_metric": {
+    "pressure": {
+      "asset_type": "junction",
+      "asset_id": "J-04",
+      "maximum_absolute_delta": 0.8828057955849999,
+      "signed_delta": -0.8828057955849999,
+      "unit": "m",
+      "timestamp": "2025-01-01T11:00:00+00:00"
+    },
+    "flow_rate": {
+      "asset_type": "pipe",
+      "asset_id": "PI-01",
+      "maximum_absolute_delta": 0.005959078628867844,
+      "signed_delta": 0.005959078628867844,
+      "unit": "m^3/s",
+      "timestamp": "2025-01-01T06:00:00+00:00"
+    },
+    "water_level": {
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "maximum_absolute_delta": 0.8634823095454323,
+      "signed_delta": -0.8634823095454323,
+      "unit": "m",
+      "timestamp": "2025-01-01T12:00:00+00:00"
+    }
+  },
+  "ranking_by_metric": {
+    "pressure": [
+      {
+        "asset_type": "junction",
+        "asset_id": "J-04",
+        "maximum_absolute_delta": 0.8828057955849999,
+        "signed_delta": -0.8828057955849999,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-03",
+        "maximum_absolute_delta": 0.8812156164642317,
+        "signed_delta": -0.8812156164642317,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-02",
+        "maximum_absolute_delta": 0.8794378183428648,
+        "signed_delta": -0.8794378183428648,
+        "unit": "m",
+        "timestamp": "2025-01-01T11:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-01",
+        "maximum_absolute_delta": 0.8583259133502708,
+        "signed_delta": -0.8583259133502708,
+        "unit": "m",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      }
+    ],
+    "flow_rate": [
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-01",
+        "maximum_absolute_delta": 0.005959078628867844,
+        "signed_delta": 0.005959078628867844,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pump",
+        "asset_id": "P-01",
+        "maximum_absolute_delta": 0.005114826672790708,
+        "signed_delta": 0.005114826672790708,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-02",
+        "maximum_absolute_delta": 0.00306460391516808,
+        "signed_delta": 0.00306460391516808,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "valve",
+        "asset_id": "V-01",
+        "maximum_absolute_delta": 0.0029487908544262456,
+        "signed_delta": 0.0029487908544262456,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-05",
+        "maximum_absolute_delta": 0.0029353960848460025,
+        "signed_delta": -0.0029353960848460025,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T11:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-03",
+        "maximum_absolute_delta": 0.00011581306077081111,
+        "signed_delta": 0.00011581306077081111,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T10:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-04",
+        "maximum_absolute_delta": 0.00011581306077081089,
+        "signed_delta": 0.00011581306077081089,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T10:00:00+00:00"
+      }
+    ],
+    "water_level": [
+      {
+        "asset_type": "tank",
+        "asset_id": "T-STORAGE",
+        "maximum_absolute_delta": 0.8634823095454323,
+        "signed_delta": -0.8634823095454323,
+        "unit": "m",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      }
+    ]
+  },
+  "status_changes": [],
+  "baseline_warnings": [],
+  "scenario_warnings": []
+}

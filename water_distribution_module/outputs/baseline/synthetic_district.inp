@@ -1,0 +1,121 @@
+[TITLE]
+
+[JUNCTIONS]
+;ID                      Elevation       Demand Pattern
+ J-01                              85               4                            ;
+ J-02                              88               5                            ;
+ J-03                              90               4                            ;
+ J-04                              89               6                            ;
+
+[RESERVOIRS]
+;ID                                   Head                  Pattern
+ R-SOURCE                          96                            ;
+
+[TANKS]
+;ID                              Elevation           Init Level            Min Level            Max Level             Diameter           Min Volume Volume Curve         Overflow
+ T-STORAGE                         97               4               2               8              10               0                                             ;
+
+[PIPES]
+;ID                   Node1                Node2                              Length             Diameter            Roughness           Minor Loss               Status
+ PI-01                T-STORAGE            J-01                             200             300             130               0                 Open   ;
+ PI-02                J-01                 J-02                             600             250             130               0                 Open   ;
+ PI-03                J-02                 J-03                             500             200             130               0                 Open   ;
+ PI-04                J-03                 J-04                             450             200             130               0                 Open   ;
+ PI-05                J-04                 J-01                             700             250             130               0                 Open   ;
+
+[PUMPS]
+;ID                   Node1                Node2                Properties
+ P-01                 R-SOURCE             J-01                 HEAD     PC-01                  ;
+
+[VALVES]
+;ID                   Node1                Node2                            Diameter Type              Setting           Minor Loss
+ V-01                 J-02                 J-04                             150 TCV              1.5               0   ;
+
+[TAGS]
+;type      name       tag
+
+[DEMANDS]
+;ID        Demand     Pattern
+
+[STATUS]
+;ID        Setting
+
+[PATTERNS]
+;ID        Multipliers
+
+[CURVES]
+;ID         X-Value      Y-Value
+;PUMP: PC-01
+ PC-01          0.000000    12.000000   ;
+ PC-01         20.000000     5.000000   ;
+ PC-01         40.000000     1.000000   ;
+ PC-01         60.000000     0.000000   ;
+
+
+[CONTROLS]
+
+[RULES]
+
+[ENERGY]
+GLOBAL PRICE           0.0000
+
+[EMITTERS]
+;ID        Flow coefficient
+
+[QUALITY]
+
+[SOURCES]
+;Node      Type       Quality    Pattern
+
+[REACTIONS]
+;Type           Pipe/Tank               Coefficient
+
+ ORDER BULK 1
+ ORDER TANK 1
+ ORDER WALL 1
+ GLOBAL BULK 0.0000
+ GLOBAL WALL 0.0000
+
+[MIXING]
+;Tank ID             Model Fraction
+
+[TIMES]
+DURATION             24:00:00
+HYDRAULIC TIMESTEP   01:00:00
+QUALITY TIMESTEP     00:06:00
+PATTERN TIMESTEP     01:00:00
+PATTERN START        00:00:00
+REPORT TIMESTEP      01:00:00
+REPORT START         00:00:00
+START CLOCKTIME      00:00:00 AM
+RULE TIMESTEP        00:06:00
+STATISTIC            NONE
+
+[REPORT]
+
+[OPTIONS]
+UNITS                LPS
+HEADLOSS             H-W
+SPECIFIC GRAVITY     1
+VISCOSITY            1
+TRIALS               200
+ACCURACY             0.001
+CHECKFREQ            2
+MAXCHECK             10
+UNBALANCED           STOP
+PATTERN              1
+DEMAND MULTIPLIER    1
+EMITTER EXPONENT     0.5
+QUALITY              NONE
+DIFFUSIVITY          1
+TOLERANCE            0.01
+
+[VERTICES]
+;Link      X-Coord    Y-Coord
+
+[LABELS]
+
+[BACKDROP]
+UNITS    NONE
+
+[END]

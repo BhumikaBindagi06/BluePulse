@@ -1,0 +1,713 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "synthetic-pipe-burst-01",
+  "fault_type": "pipe_burst",
+  "baseline_network_id": "bluepulse-synthetic-district-v1",
+  "simulation_id": "f2421f9e-82f3-4dba-a2d3-243efbc3c46f",
+  "comparison_tolerance": 1e-09,
+  "affected_assets": [
+    {
+      "asset_type": "junction",
+      "asset_id": "J-01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-I02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-I03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-I04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-I05"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-I06"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-M02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-M03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-M04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-M05"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-M06"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-P01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-P02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "LEAKNODE-108B08980E"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "LEAKPIPE-108B08980E"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PD-01"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PD-02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-01"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-03"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-04"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-TANK"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-02"
+    },
+    {
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-M"
+    }
+  ],
+  "affected_asset_count": 34,
+  "most_affected_by_metric": {
+    "pressure": {
+      "asset_type": "junction",
+      "asset_id": "J-03",
+      "maximum_absolute_delta": 7.987466635416794,
+      "signed_delta": -7.987466635416794,
+      "unit": "m",
+      "timestamp": "2025-01-01T08:00:00+00:00"
+    },
+    "flow_rate": {
+      "asset_type": "pipe",
+      "asset_id": "PI-TANK",
+      "maximum_absolute_delta": 0.055128301074620176,
+      "signed_delta": 0.055128301074620176,
+      "unit": "m^3/s",
+      "timestamp": "2025-01-01T06:00:00+00:00"
+    },
+    "water_level": {
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "maximum_absolute_delta": 2.4471427983639984,
+      "signed_delta": -2.4471427983639984,
+      "unit": "m",
+      "timestamp": "2025-01-01T08:00:00+00:00"
+    }
+  },
+  "ranking_by_metric": {
+    "pressure": [
+      {
+        "asset_type": "junction",
+        "asset_id": "J-03",
+        "maximum_absolute_delta": 7.987466635416794,
+        "signed_delta": -7.987466635416794,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H03",
+        "maximum_absolute_delta": 7.987466635416794,
+        "signed_delta": -7.987466635416794,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-04",
+        "maximum_absolute_delta": 7.810199993223861,
+        "signed_delta": -7.810199993223861,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H04",
+        "maximum_absolute_delta": 7.810199993223861,
+        "signed_delta": -7.810199993223861,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-02",
+        "maximum_absolute_delta": 7.620220545703987,
+        "signed_delta": -7.620220545703987,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H02",
+        "maximum_absolute_delta": 7.620220545703987,
+        "signed_delta": -7.620220545703987,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-01",
+        "maximum_absolute_delta": 7.097858124252809,
+        "signed_delta": -7.097858124252809,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H01",
+        "maximum_absolute_delta": 7.097858124252809,
+        "signed_delta": -7.097858124252809,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-P01",
+        "maximum_absolute_delta": 6.973984771537971,
+        "signed_delta": -6.973984771537971,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-P02",
+        "maximum_absolute_delta": 6.973984771537971,
+        "signed_delta": -6.973984771537971,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-I02",
+        "maximum_absolute_delta": 2.7132832011966883,
+        "signed_delta": -2.7132832011966883,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-I03",
+        "maximum_absolute_delta": 2.7132832011966883,
+        "signed_delta": -2.7132832011966883,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-I06",
+        "maximum_absolute_delta": 2.7132832011966883,
+        "signed_delta": -2.7132832011966883,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-I04",
+        "maximum_absolute_delta": 2.713283201196674,
+        "signed_delta": -2.713283201196674,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-I05",
+        "maximum_absolute_delta": 2.713283201196674,
+        "signed_delta": -2.713283201196674,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-M02",
+        "maximum_absolute_delta": 0.4805128224890467,
+        "signed_delta": -0.4805128224890467,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-M03",
+        "maximum_absolute_delta": 0.4805128224890467,
+        "signed_delta": -0.4805128224890467,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-M04",
+        "maximum_absolute_delta": 0.4805128224890467,
+        "signed_delta": -0.4805128224890467,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-M05",
+        "maximum_absolute_delta": 0.4805128224890467,
+        "signed_delta": -0.4805128224890467,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-M06",
+        "maximum_absolute_delta": 0.4805128224890467,
+        "signed_delta": -0.4805128224890467,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      }
+    ],
+    "flow_rate": [
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-TANK",
+        "maximum_absolute_delta": 0.055128301074620176,
+        "signed_delta": 0.055128301074620176,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-03",
+        "maximum_absolute_delta": 0.04556800294997648,
+        "signed_delta": 0.04556800294997648,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T06:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-04",
+        "maximum_absolute_delta": 0.03542181899693633,
+        "signed_delta": -0.03542181899693633,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "pump",
+        "asset_id": "P-01",
+        "maximum_absolute_delta": 0.032635699400649254,
+        "signed_delta": 0.032635699400649254,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "pump",
+        "asset_id": "P-02",
+        "maximum_absolute_delta": 0.032635699400649254,
+        "signed_delta": 0.032635699400649254,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PD-01",
+        "maximum_absolute_delta": 0.032635699400649254,
+        "signed_delta": 0.032635699400649254,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PD-02",
+        "maximum_absolute_delta": 0.032635699400649254,
+        "signed_delta": 0.032635699400649254,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-02",
+        "maximum_absolute_delta": 0.02984957980436218,
+        "signed_delta": 0.02984957980436218,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-01",
+        "maximum_absolute_delta": 0.029849579804362175,
+        "signed_delta": 0.029849579804362175,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      }
+    ],
+    "water_level": [
+      {
+        "asset_type": "tank",
+        "asset_id": "T-STORAGE",
+        "maximum_absolute_delta": 2.4471427983639984,
+        "signed_delta": -2.4471427983639984,
+        "unit": "m",
+        "timestamp": "2025-01-01T08:00:00+00:00"
+      }
+    ]
+  },
+  "status_changes": [
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-M",
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T08:15:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-M",
+      "timestamp": "2025-01-01T08:15:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T08:30:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-M",
+      "timestamp": "2025-01-01T08:30:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T08:45:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-M",
+      "timestamp": "2025-01-01T08:45:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-M",
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T09:15:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-M",
+      "timestamp": "2025-01-01T09:15:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T09:30:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-M",
+      "timestamp": "2025-01-01T09:30:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T09:45:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-M",
+      "timestamp": "2025-01-01T09:45:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T10:15:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T10:30:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T10:45:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T11:15:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T11:30:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T11:45:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    }
+  ],
+  "baseline_warnings": [],
+  "scenario_warnings": [
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T08:15:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T08:30:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T08:45:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T09:15:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T09:30:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T09:45:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:15:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:30:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:45:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:15:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:30:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:45:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999871 m is outside configured bounds [1, 7] m"
+    }
+  ]
+}

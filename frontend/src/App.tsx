@@ -20,6 +20,12 @@ const NAVIGATION_ITEMS: NavigationItem[] = [
     stageLabel: "Stage 2A Live",
   },
   {
+    id: "water-distribution",
+    label: "Water Distribution",
+    subtitle: "Member 1 WNTR hydraulic simulation and virtual sensors",
+    stageLabel: "Phase 7 Live",
+  },
+  {
     id: "evidence",
     label: "Evidence",
     subtitle: "Normalized evidence items collected from readings and events",
@@ -52,8 +58,9 @@ const NAVIGATION_ITEMS: NavigationItem[] = [
 ];
 
 export default function App() {
-  const [activeSection, setActiveSection] = useState<DashboardSectionId>("overview");
+  const [activeSection, setActiveSection] = useState<DashboardSectionId>("water-distribution");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(true);
   const health = useBackendHealth();
 
   const currentSection = useMemo(
@@ -64,13 +71,15 @@ export default function App() {
   );
 
   return (
-    <div className="app-shell">
+    <div className={`app-shell ${activeSection === "water-distribution" ? "app-shell--twin" : ""}`}>
       <Sidebar
         items={NAVIGATION_ITEMS}
         activeSection={activeSection}
         onSelectSection={setActiveSection}
         isOpenMobile={isMobileMenuOpen}
         onCloseMobile={() => setIsMobileMenuOpen(false)}
+        isCollapsed={isSidebarCollapsed}
+        onToggleCollapse={() => setIsSidebarCollapsed((prev) => !prev)}
       />
 
       <div className="main-shell">
@@ -80,7 +89,7 @@ export default function App() {
           onOpenMobileMenu={() => setIsMobileMenuOpen(true)}
         />
 
-        <main className="workspace">
+        <main className={`workspace ${activeSection === "water-distribution" ? "workspace--twin" : ""}`}>
           <SectionContent
             activeSection={activeSection}
             health={health}

@@ -44,6 +44,22 @@ export interface ReadingListSummaryResponse {
   items: Array<Record<string, unknown>>;
 }
 
+/** Matches `ReadingResponse` while retaining the flexible metrics JSON payload. */
+export interface IngestedWaterReading {
+  id: number;
+  domain: string;
+  asset_id: string;
+  asset_type: string | null;
+  resolution: string;
+  recorded_at: string;
+  source_module: string;
+  source_id: string | null;
+  unit: string | null;
+  quality_status: string;
+  model_version: string | null;
+  metrics: Record<string, unknown>;
+}
+
 export interface EventQueryOptions {
   domain?: "" | DomainType;
   scenario_name?: string;

@@ -1,0 +1,767 @@
+{
+  "schema_version": "1.0",
+  "scenario_id": "synthetic-pump-failure-01",
+  "fault_type": "pump_failure",
+  "baseline_network_id": "bluepulse-synthetic-district-v1",
+  "simulation_id": "ca7cd86f-c27b-4193-a995-6fe5d2838593",
+  "comparison_tolerance": 1e-09,
+  "affected_assets": [
+    {
+      "asset_type": "junction",
+      "asset_id": "J-01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-H04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-I02"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-I03"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-I04"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-I05"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-I06"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-P01"
+    },
+    {
+      "asset_type": "junction",
+      "asset_id": "J-P02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PD-01"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PD-02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-01"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-02"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-03"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-04"
+    },
+    {
+      "asset_type": "pipe",
+      "asset_id": "PI-TANK"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-02"
+    },
+    {
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I"
+    }
+  ],
+  "affected_asset_count": 26,
+  "most_affected_by_metric": {
+    "pressure": {
+      "asset_type": "junction",
+      "asset_id": "J-P01",
+      "maximum_absolute_delta": 5.216488655619486,
+      "signed_delta": -5.216488655619486,
+      "unit": "m",
+      "timestamp": "2025-01-01T10:45:00+00:00"
+    },
+    "flow_rate": {
+      "asset_type": "pump",
+      "asset_id": "P-02",
+      "maximum_absolute_delta": 0.024003410607879996,
+      "signed_delta": 0.024003410607879996,
+      "unit": "m^3/s",
+      "timestamp": "2025-01-01T10:45:00+00:00"
+    },
+    "water_level": {
+      "asset_type": "tank",
+      "asset_id": "T-STORAGE",
+      "maximum_absolute_delta": 1.777279985368665,
+      "signed_delta": -1.777279985368665,
+      "unit": "m",
+      "timestamp": "2025-01-01T10:45:00+00:00"
+    }
+  },
+  "ranking_by_metric": {
+    "pressure": [
+      {
+        "asset_type": "junction",
+        "asset_id": "J-P01",
+        "maximum_absolute_delta": 5.216488655619486,
+        "signed_delta": -5.216488655619486,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-03",
+        "maximum_absolute_delta": 5.20712815274949,
+        "signed_delta": -5.20712815274949,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H03",
+        "maximum_absolute_delta": 5.20712815274949,
+        "signed_delta": -5.20712815274949,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-02",
+        "maximum_absolute_delta": 5.201767822970098,
+        "signed_delta": -5.201767822970098,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H02",
+        "maximum_absolute_delta": 5.201767822970098,
+        "signed_delta": -5.201767822970098,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-04",
+        "maximum_absolute_delta": 5.199640199344216,
+        "signed_delta": -5.199640199344216,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H04",
+        "maximum_absolute_delta": 5.199640199344216,
+        "signed_delta": -5.199640199344216,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-01",
+        "maximum_absolute_delta": 5.186015896464468,
+        "signed_delta": -5.186015896464468,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-H01",
+        "maximum_absolute_delta": 5.186015896464468,
+        "signed_delta": -5.186015896464468,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-P02",
+        "maximum_absolute_delta": 5.09567976970645,
+        "signed_delta": -5.09567976970645,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-I06",
+        "maximum_absolute_delta": 0.54983099746633,
+        "signed_delta": -0.54983099746633,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-I02",
+        "maximum_absolute_delta": 0.5498309974663158,
+        "signed_delta": -0.5498309974663158,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-I03",
+        "maximum_absolute_delta": 0.5498309974663158,
+        "signed_delta": -0.5498309974663158,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-I04",
+        "maximum_absolute_delta": 0.5498309974663158,
+        "signed_delta": -0.5498309974663158,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "junction",
+        "asset_id": "J-I05",
+        "maximum_absolute_delta": 0.5498309974663158,
+        "signed_delta": -0.5498309974663158,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      }
+    ],
+    "flow_rate": [
+      {
+        "asset_type": "pump",
+        "asset_id": "P-02",
+        "maximum_absolute_delta": 0.024003410607879996,
+        "signed_delta": 0.024003410607879996,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PD-02",
+        "maximum_absolute_delta": 0.024003410607879996,
+        "signed_delta": 0.024003410607879996,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      },
+      {
+        "asset_type": "pump",
+        "asset_id": "P-01",
+        "maximum_absolute_delta": 0.021972783974879947,
+        "signed_delta": -0.021972783974879947,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PD-01",
+        "maximum_absolute_delta": 0.021972783974879947,
+        "signed_delta": -0.021972783974879947,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T11:45:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-TANK",
+        "maximum_absolute_delta": 0.016594918623735064,
+        "signed_delta": -0.016594918623735064,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-01",
+        "maximum_absolute_delta": 0.008629606784623697,
+        "signed_delta": 0.008629606784623697,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-02",
+        "maximum_absolute_delta": 0.008629606784623697,
+        "signed_delta": 0.008629606784623697,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-03",
+        "maximum_absolute_delta": 0.007965311839111363,
+        "signed_delta": -0.007965311839111363,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      },
+      {
+        "asset_type": "pipe",
+        "asset_id": "PI-04",
+        "maximum_absolute_delta": 0.007965311839111363,
+        "signed_delta": -0.007965311839111363,
+        "unit": "m^3/s",
+        "timestamp": "2025-01-01T12:00:00+00:00"
+      }
+    ],
+    "water_level": [
+      {
+        "asset_type": "tank",
+        "asset_id": "T-STORAGE",
+        "maximum_absolute_delta": 1.777279985368665,
+        "signed_delta": -1.777279985368665,
+        "unit": "m",
+        "timestamp": "2025-01-01T10:45:00+00:00"
+      }
+    ]
+  },
+  "status_changes": [
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T06:15:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T06:30:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T06:45:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T07:15:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T07:30:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T07:45:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T08:15:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T08:30:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T08:45:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T09:15:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T09:30:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T09:45:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T10:15:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T10:30:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T10:45:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T10:45:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T11:15:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T11:15:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T11:30:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T11:30:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    },
+    {
+      "asset_type": "pump",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T11:45:00+00:00",
+      "baseline_status": "OPEN",
+      "scenario_status": "CLOSED"
+    },
+    {
+      "asset_type": "valve",
+      "asset_id": "V-I",
+      "timestamp": "2025-01-01T11:45:00+00:00",
+      "baseline_status": "ACTIVE",
+      "scenario_status": "OPEN"
+    }
+  ],
+  "baseline_warnings": [],
+  "scenario_warnings": [
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T06:00:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T06:15:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T06:30:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T06:45:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T07:00:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T07:15:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T07:30:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T07:45:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T08:00:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T08:15:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T08:30:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T08:45:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T09:00:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T09:15:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T09:30:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T09:45:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T10:00:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T10:15:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T10:30:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T10:45:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999876 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T10:45:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999876 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T11:00:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:15:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999876 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T11:15:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:30:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999876 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T11:30:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T11:45:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999876 m is outside configured bounds [1, 7] m"
+    },
+    {
+      "code": "pump_not_open",
+      "asset_id": "P-01",
+      "timestamp": "2025-01-01T11:45:00+00:00",
+      "scope": "timestep",
+      "message": "Pump status is CLOSED"
+    },
+    {
+      "code": "tank_level_out_of_bounds",
+      "asset_id": "T-STORAGE",
+      "timestamp": "2025-01-01T12:00:00+00:00",
+      "scope": "timestep",
+      "message": "Tank water level 0.999876 m is outside configured bounds [1, 7] m"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "network_id": "bluepulse-synthetic-district-v1",
+  "model_version": "0.2.0",
+  "coordinate_source": {
+    "kind": "unavailable",
+    "description": "No authoritative or field-supplied water-network GIS data is configured."
+  },
+  "source_crs": null,
+  "target_metric_crs": null,
+  "node_coordinates": {},
+  "pipe_geometries": {},
+  "pump_coordinates": {},
+  "valve_coordinates": {},
+  "pipe_properties": {},
+  "junction_pressure_zones": {}
+}
